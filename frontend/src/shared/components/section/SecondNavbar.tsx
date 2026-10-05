@@ -53,6 +53,11 @@ const Container = styled.div`
   /* border: 1px solid gray; */
   border-radius: 0 0 10px 10px;
   box-shadow: 0 0 10px gray;
+
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(30px);
 `;
 
 const BackBtn = styled.span`

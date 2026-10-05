@@ -100,6 +100,7 @@ const Container = styled.div`
   margin: 0;
   padding: 0;
   position: relative;
+  z-index: 100;
 `;
 
 const Img = styled.img`

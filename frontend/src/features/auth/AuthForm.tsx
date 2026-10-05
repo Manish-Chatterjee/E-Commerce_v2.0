@@ -124,8 +124,8 @@ const AuthForm = ({ mode }: AuthFormProps) => {
               type={`${show ? "text" : "password"}`}
               required
             />
-            <IconButton onClick={() => setShow(!show)}>
-              {show ? <FaEyeSlash /> : <FaEye />}
+            <IconButton type="button" onClick={() => setShow(!show)}>
+              {show ? <FaEye /> : <FaEyeSlash />}
             </IconButton>
           </Input>
 

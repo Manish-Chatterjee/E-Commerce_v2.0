@@ -109,8 +109,10 @@ public class AuthController {
         ResponseCookie cookie = ResponseCookie
                 .from("jwt", token)
                 .httpOnly(true)
-                .secure(true)
-                .sameSite("None")
+                .secure(true) // for prod
+                //.secure(false) // for local
+                .sameSite("None") // for prod
+                //.sameSite("Lax") // for local
                 .path("/")
                 .maxAge(24 * 60 * 60)
                 .build();
@@ -153,8 +155,10 @@ public class AuthController {
 	            ResponseCookie
 	                    .from("jwt", "")
 	                    .httpOnly(true)
-	                    .secure(true)
-	                    .sameSite("None")
+	                    .secure(true) // for prod
+	                    //.secure(false) // for local
+	                    .sameSite("None") // for prod
+	                    //.sameSite("Lax") // for local
 	                    .path("/")
 	                    .maxAge(0)
 	                    .build();

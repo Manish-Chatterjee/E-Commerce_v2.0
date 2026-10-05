@@ -70,13 +70,13 @@ const ProductCard = ({ orders, filteredOpt }: ProductCardProps) => {
   //   fetchOrders();
   // }, []);
 
-const filteredItems = orders.filter((item) => {
-  if (filteredOpt === "") {
-    return true;
-  } else {
-    return item.status === filteredOpt.toUpperCase()
-  }
-});
+  const filteredItems = orders.filter((item) => {
+    if (filteredOpt === "") {
+      return true;
+    } else {
+      return item.status === filteredOpt.toUpperCase();
+    }
+  });
 
   return (
     <>
@@ -172,6 +172,7 @@ const Container = styled.div`
 const CardContainer = styled.div`
   /* border: 2px dashed blue; */
   margin-bottom: 40px;
+  margin-right: 15px;
 `;
 
 const Status = styled.span<{ $status: string }>`

@@ -108,10 +108,11 @@ const NavbarContainer = styled.div`
   padding: 5px 15px;
   box-sizing: border-box;
 
-  position: absolute;
+  position: fixed;
   left: 50%;
   top: 0;
   transform: translateX(-50%);
+  z-index: 100;
 `;
 
 const Section = styled.div`

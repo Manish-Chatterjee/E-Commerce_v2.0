@@ -2,11 +2,11 @@ import type { Product } from "@/features/shop/types/product";
 import Button from "@/shared/components/ui/Button";
 import { useEffect, useState } from "react";
 import styled from "styled-components";
-import SecondNavbar from "@/shared/components/section/SecondNavbar";
 import { useNavigate } from "react-router-dom";
 import WishlistBtn from "@/shared/components/ui/WishlistBtn";
 import { useDataMode } from "@/shared/context/DataMode_Context/useDataMode";
 import { getShopService } from "@/features/shop/services/shopService";
+import Wishlist_HistoryNavbar from "@/shared/components/section/Wishlist_HistoryNavbar";
 
 const Wishlist = () => {
   const [products, setProducts] = useState<Product[]>([]);
@@ -18,7 +18,7 @@ const Wishlist = () => {
       try {
         const shopService = getShopService(mode);
         const productData = await shopService.getAllProducts();
-        console.log(productData,'PD')
+        console.log(productData, "PD");
         setProducts(productData);
       } catch (error) {
         console.log(error);
@@ -41,7 +41,13 @@ const Wishlist = () => {
 
   return (
     <>
-      <SecondNavbar logo={""} />
+      <Wishlist_HistoryNavbar pageName="wishlist" />
+      {filteredWishlist.length === 0 && (
+        <Image
+          src="https://img.magnific.com/premium-vector/empty-box-concept-illustration_114360-29453.jpg"
+          alt="empty wishlist"
+        />
+      )}
       {filteredWishlist.map((item) => (
         <Container key={item.id}>
           <Img src={item.productImage} alt="img" width={300} />
@@ -92,4 +98,8 @@ const BtnContainer = styled.span`
   display: flex;
   justify-content: space-between;
   width: 300px;
+`;
+
+const Image = styled.img`
+  margin: auto;
 `;
