@@ -12,6 +12,14 @@ _ESNTL is a full-stack e-commerce application built with React, TypeScript, Spri
 
 </div>
 
+
+<!--## Project Versions
+
+| Version | Database | Description |
+|---|---|---
+| [v1.0.0](../../tree/v1.0.0) | MySQL | Original implementation |
+| [v2.0.0](../../tree/v2.0.0) | PostgreSQL | PostgreSQL with JSONB product discovery |
+
 <!-- <br/> -->
 
 <h2 style="border: 0.1px solid white; font-family: Sail; box-shadow: 0 0 10px white; border-radius: 5px; width: fit-content; padding: 5px 7px; margin-block: 20px">
