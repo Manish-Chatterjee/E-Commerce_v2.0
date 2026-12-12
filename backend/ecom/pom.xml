@@ -62,6 +62,11 @@
 			<groupId>org.springframework.boot</groupId>
 			<artifactId>spring-boot-starter-webmvc</artifactId>
 		</dependency>
+		
+		<dependency>
+    		<groupId>com.fasterxml.jackson.core</groupId>
+    		<artifactId>jackson-databind</artifactId>
+		</dependency>
 
 		<dependency>
 			<groupId>org.springframework.boot</groupId>
@@ -123,7 +128,7 @@
 			<artifactId>spring-boot-starter-webmvc-test</artifactId>
 			<scope>test</scope>
 		</dependency>
-		
+
 		<!-- for console log color differentiation between INFO, WARN, ERROR -->
 		<!-- Source: https://mvnrepository.com/artifact/org.fusesource.jansi/jansi -->
 <dependency>
@@ -133,7 +138,7 @@
     <scope>compile</scope>
 </dependency>
 
-<!-- jwt -->
+		<!-- jwt -->
 <dependency>
     <groupId>io.jsonwebtoken</groupId>
     <artifactId>jjwt-api</artifactId>

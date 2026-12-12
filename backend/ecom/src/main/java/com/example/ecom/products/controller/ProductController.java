@@ -4,6 +4,7 @@ import java.util.List;
 import java.util.Map;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PatchMapping;
@@ -21,43 +22,66 @@ import com.example.ecom.products.service.ProductService;
 @RequestMapping("/api/products")
 public class ProductController {
 
-	@Autowired
-	private ProductService productService;
+//	@Autowired (field-level injection)
+//	private ProductService productService;
+
+	private final ProductService productService;
+
+	public ProductController(ProductService productService) {
+		this.productService = productService;
+	}
+
+//	@GetMapping("/id/{id}")   without ResponseEntity
+//	public Product getItemById(@PathVariable long id) {
+//		return productService.getItemById(id);
+//	}
 
 	@GetMapping("/id/{id}")
-	public Product getItemById(@PathVariable long id) {
-		return productService.getItemById(id);
+	public ResponseEntity<Product> getItemById(@PathVariable long id) {
+		return ResponseEntity.ok(productService.getItemById(id));
 	}
-	
+
 	@GetMapping("/{productId}")
-	public Product getItemByProductId(@PathVariable String productId) {
-		return productService.getItemByProductId(productId);
+	public ResponseEntity<Product> getItemByProductId(@PathVariable String productId) {
+		return ResponseEntity.ok(productService.getItemByProductId(productId));
 	}
 
 	@GetMapping("/allProducts")
-	public List<Product> getAllProducts() {
-		return productService.getAllProducts();
+	public ResponseEntity<List<Product>> getAllProducts() {
+		return ResponseEntity.ok(productService.getAllProducts());
 	}
 
-//	@PostMapping("/save")
-//	public void saveItem(@RequestBody Product product) {
-//		productService.saveItem(product);
-//	}
 	@PostMapping("/save")
-	public Product saveProduct(@RequestBody Product product) {
-	    return productService.saveItem(product);
+	public ResponseEntity<Product> saveProduct(@RequestBody Product product) {
+		return ResponseEntity.ok(productService.saveItem(product));
+	}
+	
+	@PostMapping("/search/attributes")
+	public List<Product> searchByAttributes(
+	        @RequestBody Map<String, Object> filters) {
+
+	    return productService.findByAttributes(filters);
 	}
 
 	@PatchMapping("/{id}/wishlist")
-	public Product updateWishlist(@PathVariable Long id, @RequestBody Map<String, Boolean> request) {
-		return productService.updateWishlist(id, request.get("wishlist"));
-	}
-	
-	@PatchMapping("/{id}/stockAvailability")
-	public Product updateStockAvailability(@PathVariable Long id, @RequestBody Map<String, Boolean> request) {
-		return productService.updateStockAvailability(id, request.get("stockAvailability"));
+	public ResponseEntity<Product> updateWishlist(@PathVariable Long id, @RequestBody Map<String, Boolean> request) {
+
+		return ResponseEntity.ok(productService.updateWishlist(id, request.get("wishlist")));
 	}
 
-	// Needed proper api structure for backend related to every feature present in frontend
+	@PatchMapping("/{id}/stockAvailability")
+	public ResponseEntity<Product> updateStockAvailability(@PathVariable Long id,
+			@RequestBody Map<String, Boolean> request) {
+
+		return ResponseEntity.ok(productService.updateStockAvailability(id, request.get("stockAvailability")));
+	}
+
+	// Needed proper api structure for backend related to every feature present in
+	// frontend.
+	// Use Swagger to re-build api structure.
+
+//	Response Entity use
+//	The main purpose of ResponseEntity is to give you complete programmatic control over the entire HTTP response—specifically the status code, HTTP headers, and response body—directly from your controller method.
+//	When you return a plain Java object (like Product) from a @RestController method, Spring Boot automatically serializes it into JSON and defaults to a 200 OK status code. ResponseEntity steps in when a simple 200 OK is not enough.
 
 }

@@ -20,7 +20,7 @@ public class VariantImage {
 
 	@ManyToOne
 	@JoinColumn(name = "variant_id")
-	@JsonBackReference
+	@JsonBackReference("variant-images")
 	private ProductVariant variant;
 
 	public Long getId() {

@@ -4,6 +4,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 import com.fasterxml.jackson.annotation.JsonBackReference;
+import com.fasterxml.jackson.annotation.JsonManagedReference;
 
 import jakarta.persistence.CascadeType;
 import jakarta.persistence.Column;
@@ -33,10 +34,11 @@ public class ProductVariant {
 
 	@ManyToOne
 	@JoinColumn(name = "product_id")
-	@JsonBackReference
+	@JsonBackReference("product-variants")
 	private Product product;
 
 	@OneToMany(mappedBy = "variant", cascade = CascadeType.ALL, orphanRemoval = true)
+	@JsonManagedReference("variant-images")
 	private List<VariantImage> images = new ArrayList<>();
 
 	public Long getId() {
@@ -93,6 +95,16 @@ public class ProductVariant {
 
 	public void setImages(List<VariantImage> images) {
 		this.images = images;
+	}
+	
+	public void addImage(VariantImage image) {
+	    images.add(image);
+	    image.setVariant(this);
+	}
+
+	public void removeImage(VariantImage image) {
+	    images.remove(image);
+	    image.setVariant(null);
 	}
 }
 
