@@ -1,0 +1,1 @@
+// Virtualization controls how many product elements are mounted in the DOM.

@@ -1,13 +1,15 @@
 import ProductsCard from "./ProductsCard";
-// import products from "../../../shared/sampleData/shopPage.json";
 import styled from "styled-components";
 import { useOutletContext } from "react-router-dom";
-import { useEffect, useState } from "react";
-// import { getAllProducts } from "../api/shopApi";
+import { useEffect, useMemo, useState } from "react";
 import type { Product } from "../types/product";
 import Loading from "@/features/loading/Loading";
 import { useDataMode } from "@/shared/context/DataMode_Context/useDataMode";
 import { getShopService } from "../services/shopService";
+
+import useClientPagination from "@/shared/hooks/useClientPagination";
+import Pagination from "@/shared/components/ui/Pagination";
+import VirtualizedProductsGrid from "./VirtualizedProductsGrid";
 
 type ProductsGridProps = {
   onAddToCart: () => void;
@@ -24,17 +26,16 @@ const ProductsGrid = ({ onAddToCart }: ProductsGridProps) => {
   const [loading, setLoading] = useState<boolean>(true);
 
   const { mode } = useDataMode();
-  console.log(mode,'shop mode')
 
   // getting from db through sb (or) local storage
   useEffect(() => {
     const fetchProducts = async () => {
+      setLoading(true);
+
       try {
         const shopService = getShopService(mode);
-
         const products = await shopService.getAllProducts();
 
-        // console.log(products,'products LOCAL')
         setProducts(products);
       } catch (error) {
         console.log(error);
@@ -45,31 +46,68 @@ const ProductsGrid = ({ onAddToCart }: ProductsGridProps) => {
 
     fetchProducts();
   }, [mode]);
-  /////////////////////////
 
-  const filteredData = products.filter((item) =>
-    item.productName.toLowerCase().includes(searchQuery.toLowerCase()),
+  // Filter products based on search query
+  const filteredData = useMemo(
+    () =>
+      products.filter((item) =>
+        item.productName.toLowerCase().includes(searchQuery.toLowerCase()),
+      ),
+    [products, searchQuery],
   );
+
+  // Client-side pagination
+  const {
+    currentPage,
+    pageSize,
+    totalItems,
+    totalPages,
+    paginatedItems,
+    handlePageChange,
+    handlePageSizeChange,
+  } = useClientPagination<Product>({
+    items: filteredData,
+    initialPageSize: 12,
+    resetKey: searchQuery,
+  });
 
   if (loading) {
     return <Loading />;
   }
 
   return (
-    <ProductCardsContainer>
+    <>
       {filteredData.length > 0 ? (
-        filteredData.map((items) => (
-          <ProductsCard
-            key={items.id}
-            items={items}
+        <>
+          {/* <ProductCardsContainer>
+            {paginatedItems.map((items) => (
+              <ProductsCard
+                key={items.id}
+                items={items}
+                onAddToCart={onAddToCart}
+                disabled={!items.stockAvailability}
+              />
+            ))}
+          </ProductCardsContainer> */}
+          {/* the data is passed to the VirtualizedProductsGrid and displayed based on the paginated page's item */}
+          <VirtualizedProductsGrid
+            products={paginatedItems}
             onAddToCart={onAddToCart}
-            disabled={!items.stockAvailability}
           />
-        ))
+
+          <Pagination
+            currentPage={currentPage}
+            totalPages={totalPages}
+            totalItems={totalItems}
+            pageSize={pageSize}
+            onPageChange={handlePageChange}
+            onPageSizeChange={handlePageSizeChange}
+          />
+        </>
       ) : (
-        <p>No item found</p>
+        <NoProducts>No item found</NoProducts>
       )}
-    </ProductCardsContainer>
+    </>
   );
 };
 
@@ -84,4 +122,9 @@ const ProductCardsContainer = styled.div`
   justify-content: center;
   align-items: center;
   place-items: center;
+`;
+
+const NoProducts = styled.p`
+  padding: 30px;
+  text-align: center;
 `;

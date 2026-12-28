@@ -33,14 +33,22 @@ const ProductsCard = ({ items, disabled }: CardProps) => {
     <CardContainer $disabled={disabled}>
       <>
         <BrandContainer>
-          <img src={productBrandLogo} about="brand" width={50} height={50} />
+          <img
+            src={productBrandLogo}
+            alt="brand image"
+            width={50}
+            height={50}
+            loading="lazy"
+            title={productBrand}
+          />
         </BrandContainer>
         <ProductImg
           src={productImage}
-          alt="image"
+          alt="product image"
           width={100}
           height={100}
           brand={productBrand}
+          loading="lazy"
           $disabled={disabled}
         />
       </>
