@@ -9,13 +9,15 @@ type UseClientPaginationProps<T> = {
   resetKey?: string;
 };
 
-const useClientPagination = <T,>({
+const useClientPagination = <T>({
   items,
   initialPageSize = 12,
-//   resetKey,
+  //   resetKey,
 }: UseClientPaginationProps<T>) => {
   const [currentPage, setCurrentPage] = useState(1);
-  const [pageSize, setPageSize] = useState(initialPageSize);
+  // const [pageSize, setPageSize] = useState(initialPageSize);
+  const [manualPageSize, setManualPageSize] = useState<number | null>(null);
+  const pageSize = manualPageSize ?? initialPageSize;
 
   const totalItems = items.length;
 
@@ -25,24 +27,24 @@ const useClientPagination = <T,>({
   );
 
   // Derive a valid page without updating state in an effect
-const validCurrentPage = Math.min(currentPage, totalPages);
+  const validCurrentPage = Math.min(currentPage, totalPages);
 
   const paginatedItems = useMemo(
     () => paginateItems(items, validCurrentPage, pageSize),
     [items, validCurrentPage, pageSize],
   );
 
-//   // Reset pagination when the search/filter changes
-//   useEffect(() => {
-//     setCurrentPage(1);
-//   }, [resetKey]);
+  //   // Reset pagination when the search/filter changes
+  //   useEffect(() => {
+  //     setCurrentPage(1);
+  //   }, [resetKey]);
 
-//   // Handle cases where the dataset becomes smaller
-//   useEffect(() => {
-//     if (currentPage > totalPages) {
-//       setCurrentPage(totalPages);
-//     }
-//   }, [currentPage, totalPages]);
+  //   // Handle cases where the dataset becomes smaller
+  //   useEffect(() => {
+  //     if (currentPage > totalPages) {
+  //       setCurrentPage(totalPages);
+  //     }
+  //   }, [currentPage, totalPages]);
 
   const handlePageChange = (page: number) => {
     if (page >= 1 && page <= totalPages) {
@@ -52,7 +54,8 @@ const validCurrentPage = Math.min(currentPage, totalPages);
 
   const handlePageSizeChange = (size: number) => {
     if (size > 0) {
-      setPageSize(size);
+      // setPageSize(size);
+      setManualPageSize(size);
       setCurrentPage(1);
     }
   };
@@ -69,7 +72,6 @@ const validCurrentPage = Math.min(currentPage, totalPages);
 };
 
 export default useClientPagination;
-
 
 // A few important concepts:
 // - useState maintains the current page and page size.

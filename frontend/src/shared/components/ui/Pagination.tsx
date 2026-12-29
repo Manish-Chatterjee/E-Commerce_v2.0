@@ -7,6 +7,7 @@ type PaginationProps = {
   totalPages: number;
   totalItems: number;
   pageSize: number;
+  basePageSize: number;
   onPageChange: (page: number) => void;
   onPageSizeChange: (size: number) => void;
 };
@@ -16,6 +17,7 @@ const Pagination = ({
   totalPages,
   totalItems,
   pageSize,
+  basePageSize,
   onPageChange,
   onPageSizeChange,
 }: PaginationProps) => {
@@ -31,7 +33,10 @@ const Pagination = ({
   return (
     <PaginationContainer>
       <PageInfo>
-        Showing {totalItems === 0 ? 0 : (currentPage - 1) * pageSize + 1}
+        Showing{" "}
+        {totalItems === 0
+          ? 0
+          : Math.min((currentPage - 1) * pageSize + 1, totalItems)}
         {" - "}
         {Math.min(currentPage * pageSize, totalItems)}
         {" of "}
@@ -73,11 +78,15 @@ const Pagination = ({
           value={pageSize}
           onChange={(e) => onPageSizeChange(Number(e.target.value))}
         >
-          {[12, 24, 48].map((size) => (
-            <option key={size} value={size}>
-              {size}
-            </option>
-          ))}
+          {[1, 2, 3].map((multiplier) => {
+            const size = basePageSize * multiplier;
+
+            return (
+              <option key={size} value={size}>
+                {size}
+              </option>
+            );
+          })}
         </select>
       </PageSize>
     </PaginationContainer>

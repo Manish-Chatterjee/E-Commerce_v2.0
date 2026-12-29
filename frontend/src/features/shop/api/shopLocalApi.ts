@@ -5,7 +5,7 @@ import type { Product } from "../types/product";
 const WISHLIST_KEY = "wishlist";
 
 export const getAllProducts = async (): Promise<Product[]> => {
-  const response = await fetch("/data/products.json");
+  const response = await fetch("/data/databaseProducts.json");
 
   if (!response.ok) {
     throw new Error("Failed to load local products");

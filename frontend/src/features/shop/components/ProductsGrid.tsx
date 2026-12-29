@@ -1,4 +1,4 @@
-import ProductsCard from "./ProductsCard";
+// import ProductsCard from "./ProductsCard";
 import styled from "styled-components";
 import { useOutletContext } from "react-router-dom";
 import { useEffect, useMemo, useState } from "react";
@@ -10,6 +10,7 @@ import { getShopService } from "../services/shopService";
 import useClientPagination from "@/shared/hooks/useClientPagination";
 import Pagination from "@/shared/components/ui/Pagination";
 import VirtualizedProductsGrid from "./VirtualizedProductsGrid";
+import useResponsivePageSize from "@/shared/hooks/useResponsivePageSize";
 
 type ProductsGridProps = {
   onAddToCart: () => void;
@@ -56,6 +57,8 @@ const ProductsGrid = ({ onAddToCart }: ProductsGridProps) => {
     [products, searchQuery],
   );
 
+  const responsivePageSize = useResponsivePageSize();
+
   // Client-side pagination
   const {
     currentPage,
@@ -67,7 +70,7 @@ const ProductsGrid = ({ onAddToCart }: ProductsGridProps) => {
     handlePageSizeChange,
   } = useClientPagination<Product>({
     items: filteredData,
-    initialPageSize: 12,
+    initialPageSize: responsivePageSize,
     resetKey: searchQuery,
   });
 
@@ -102,6 +105,7 @@ const ProductsGrid = ({ onAddToCart }: ProductsGridProps) => {
             pageSize={pageSize}
             onPageChange={handlePageChange}
             onPageSizeChange={handlePageSizeChange}
+            basePageSize={responsivePageSize}
           />
         </>
       ) : (
@@ -113,16 +117,16 @@ const ProductsGrid = ({ onAddToCart }: ProductsGridProps) => {
 
 export default ProductsGrid;
 
-const ProductCardsContainer = styled.div`
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
-  gap: 24px;
-  padding: 20px;
+// const ProductCardsContainer = styled.div`
+//   display: grid;
+//   grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+//   gap: 24px;
+//   padding: 20px;
 
-  justify-content: center;
-  align-items: center;
-  place-items: center;
-`;
+//   justify-content: center;
+//   align-items: center;
+//   place-items: center;
+// `;
 
 const NoProducts = styled.p`
   padding: 30px;

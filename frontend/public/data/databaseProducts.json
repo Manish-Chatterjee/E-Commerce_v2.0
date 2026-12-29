@@ -1,0 +1,5854 @@
+[
+  {
+    "productId": "ESN-0001",
+    "productBrand": "Nike",
+    "productBrandLogo": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "productName": "Nike Air Jordan 1 Retro - Edition 001",
+    "price": 12999.0,
+    "stockAvailability": false,
+    "productImage": "nike-air-jordan-1-retro-edition-001-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Nike",
+      "category": "Footwear",
+      "material": "Leather",
+      "features": [
+        "Air Cushioning",
+        "Durable",
+        "High-Top Design"
+      ],
+      "specifications": {
+        "weight": "450g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-air-jordan-1-retro-edition-001-black-front.jpg"
+          },
+          {
+            "imageUrl": "nike-air-jordan-1-retro-edition-001-black-side.jpg"
+          },
+          {
+            "imageUrl": "nike-air-jordan-1-retro-edition-001-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "9",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "nike-air-jordan-1-retro-edition-001-white-front.jpg"
+          },
+          {
+            "imageUrl": "nike-air-jordan-1-retro-edition-001-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0002",
+    "productBrand": "Adidas",
+    "productBrandLogo": "https://logos-world.net/wp-content/uploads/2020/06/Adidas-Logo.png",
+    "productName": "Adidas Air Force 1 '07 - Edition 002",
+    "price": 9120.0,
+    "stockAvailability": true,
+    "productImage": "adidas-air-force-1-07-edition-002-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Adidas",
+      "category": "Footwear",
+      "material": "Leather",
+      "features": [
+        "Foam Midsole",
+        "Perforated Toe",
+        "Classic Silhouette"
+      ],
+      "specifications": {
+        "weight": "420g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-air-force-1-07-edition-002-navy-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-air-force-1-07-edition-002-navy-side.jpg"
+          },
+          {
+            "imageUrl": "adidas-air-force-1-07-edition-002-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-air-force-1-07-edition-002-grey-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-air-force-1-07-edition-002-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0003",
+    "productBrand": "Puma",
+    "productBrandLogo": "puma-logo.png",
+    "productName": "Puma Dunk Low - Edition 003",
+    "price": 9945.0,
+    "stockAvailability": true,
+    "productImage": "puma-dunk-low-edition-003-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Puma",
+      "category": "Footwear",
+      "material": "Leather",
+      "features": [
+        "Padded Collar",
+        "Rubber Outsole",
+        "Low-Top Design"
+      ],
+      "specifications": {
+        "weight": "390g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-dunk-low-edition-003-white-front.jpg"
+          },
+          {
+            "imageUrl": "puma-dunk-low-edition-003-white-side.jpg"
+          },
+          {
+            "imageUrl": "puma-dunk-low-edition-003-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-dunk-low-edition-003-sand-front.jpg"
+          },
+          {
+            "imageUrl": "puma-dunk-low-edition-003-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0004",
+    "productBrand": "New Balance",
+    "productBrandLogo": "new-balance-logo.png",
+    "productName": "New Balance Pegasus 41 - Edition 004",
+    "price": 12270.0,
+    "stockAvailability": true,
+    "productImage": "new-balance-pegasus-41-edition-004-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "New Balance",
+      "category": "Footwear",
+      "material": "Engineered Mesh",
+      "features": [
+        "Responsive Cushioning",
+        "Breathable Mesh",
+        "Lightweight"
+      ],
+      "specifications": {
+        "weight": "285g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-pegasus-41-edition-004-olive-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-pegasus-41-edition-004-olive-side.jpg"
+          },
+          {
+            "imageUrl": "new-balance-pegasus-41-edition-004-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-pegasus-41-edition-004-black-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-pegasus-41-edition-004-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0005",
+    "productBrand": "ASICS",
+    "productBrandLogo": "asics-logo.png",
+    "productName": "ASICS Metcon 9 - Edition 005",
+    "price": 12495.0,
+    "stockAvailability": true,
+    "productImage": "asics-metcon-9-edition-005-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "ASICS",
+      "category": "Footwear",
+      "material": "Synthetic",
+      "features": [
+        "Stable Heel",
+        "Training Support",
+        "Durable Outsole"
+      ],
+      "specifications": {
+        "weight": "380g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-metcon-9-edition-005-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "asics-metcon-9-edition-005-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "asics-metcon-9-edition-005-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-metcon-9-edition-005-blue-front.jpg"
+          },
+          {
+            "imageUrl": "asics-metcon-9-edition-005-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0006",
+    "productBrand": "Reebok",
+    "productBrandLogo": "reebok-logo.png",
+    "productName": "Reebok Samba OG - Edition 006",
+    "price": 11624.0,
+    "stockAvailability": true,
+    "productImage": "reebok-samba-og-edition-006-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Reebok",
+      "category": "Footwear",
+      "material": "Leather and Suede",
+      "features": [
+        "Suede Overlay",
+        "Gum Sole",
+        "Low-Profile Fit"
+      ],
+      "specifications": {
+        "weight": "320g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-samba-og-edition-006-black-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-samba-og-edition-006-black-side.jpg"
+          },
+          {
+            "imageUrl": "reebok-samba-og-edition-006-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-samba-og-edition-006-white-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-samba-og-edition-006-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0007",
+    "productBrand": "Converse",
+    "productBrandLogo": "converse-logo.png",
+    "productName": "Converse Ultraboost Light - Edition 007",
+    "price": 18749.0,
+    "stockAvailability": true,
+    "productImage": "converse-ultraboost-light-edition-007-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Converse",
+      "category": "Footwear",
+      "material": "Primeknit",
+      "features": [
+        "BOOST Cushioning",
+        "Primeknit Upper",
+        "Energy Return"
+      ],
+      "specifications": {
+        "weight": "299g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-ultraboost-light-edition-007-navy-front.jpg"
+          },
+          {
+            "imageUrl": "converse-ultraboost-light-edition-007-navy-side.jpg"
+          },
+          {
+            "imageUrl": "converse-ultraboost-light-edition-007-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-ultraboost-light-edition-007-grey-front.jpg"
+          },
+          {
+            "imageUrl": "converse-ultraboost-light-edition-007-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0008",
+    "productBrand": "Vans",
+    "productBrandLogo": "vans-logo.png",
+    "productName": "Vans 574 Core - Edition 008",
+    "price": 9999.0,
+    "stockAvailability": true,
+    "productImage": "vans-574-core-edition-008-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Vans",
+      "category": "Footwear",
+      "material": "Suede and Mesh",
+      "features": [
+        "ENCAP Cushioning",
+        "Suede Overlay",
+        "Classic Runner"
+      ],
+      "specifications": {
+        "weight": "340g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-574-core-edition-008-white-front.jpg"
+          },
+          {
+            "imageUrl": "vans-574-core-edition-008-white-side.jpg"
+          },
+          {
+            "imageUrl": "vans-574-core-edition-008-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-574-core-edition-008-sand-front.jpg"
+          },
+          {
+            "imageUrl": "vans-574-core-edition-008-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0009",
+    "productBrand": "Levi's",
+    "productBrandLogo": "levis-logo.png",
+    "productName": "Levi's GEL-Kayano 31 - Edition 009",
+    "price": 17124.0,
+    "stockAvailability": true,
+    "productImage": "levi-s-gel-kayano-31-edition-009-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Levi's",
+      "category": "Footwear",
+      "material": "Engineered Mesh",
+      "features": [
+        "PureGEL",
+        "FF BLAST PLUS",
+        "Stability Support"
+      ],
+      "specifications": {
+        "weight": "305g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-gel-kayano-31-edition-009-olive-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-gel-kayano-31-edition-009-olive-side.jpg"
+          },
+          {
+            "imageUrl": "levi-s-gel-kayano-31-edition-009-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-gel-kayano-31-edition-009-black-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-gel-kayano-31-edition-009-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0010",
+    "productBrand": "Uniqlo",
+    "productBrandLogo": "uniqlo-logo.png",
+    "productName": "Uniqlo Club C 85 - Edition 010",
+    "price": 7249.0,
+    "stockAvailability": true,
+    "productImage": "uniqlo-club-c-85-edition-010-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Uniqlo",
+      "category": "Footwear",
+      "material": "Leather",
+      "features": [
+        "EVA Midsole",
+        "Soft Leather",
+        "Minimal Design"
+      ],
+      "specifications": {
+        "weight": "350g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-club-c-85-edition-010-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-club-c-85-edition-010-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-club-c-85-edition-010-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "8",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "uniqlo-club-c-85-edition-010-blue-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-club-c-85-edition-010-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0011",
+    "productBrand": "The North Face",
+    "productBrandLogo": "north-face-logo.png",
+    "productName": "The North Face Chuck 70 High Top - Edition 011",
+    "price": 7874.0,
+    "stockAvailability": true,
+    "productImage": "the-north-face-chuck-70-high-top-edition-011-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "The North Face",
+      "category": "Footwear",
+      "material": "Canvas",
+      "features": [
+        "OrthoLite Cushioning",
+        "Canvas Upper",
+        "Vintage Details"
+      ],
+      "specifications": {
+        "weight": "420g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-chuck-70-high-top-edition-011-black-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-chuck-70-high-top-edition-011-black-side.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-chuck-70-high-top-edition-011-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-chuck-70-high-top-edition-011-white-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-chuck-70-high-top-edition-011-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0012",
+    "productBrand": "Columbia",
+    "productBrandLogo": "columbia-logo.png",
+    "productName": "Columbia Old Skool - Edition 012",
+    "price": 6499.0,
+    "stockAvailability": false,
+    "productImage": "columbia-old-skool-edition-012-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Columbia",
+      "category": "Footwear",
+      "material": "Canvas and Suede",
+      "features": [
+        "Waffle Outsole",
+        "Padded Collar",
+        "Side Stripe"
+      ],
+      "specifications": {
+        "weight": "380g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-old-skool-edition-012-navy-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-old-skool-edition-012-navy-side.jpg"
+          },
+          {
+            "imageUrl": "columbia-old-skool-edition-012-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-old-skool-edition-012-grey-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-old-skool-edition-012-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0013",
+    "productBrand": "Patagonia",
+    "productBrandLogo": "patagonia-logo.png",
+    "productName": "Patagonia 501 Original Jeans - Edition 013",
+    "price": 5624.0,
+    "stockAvailability": true,
+    "productImage": "patagonia-501-original-jeans-edition-013-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Patagonia",
+      "category": "Apparel",
+      "material": "Denim",
+      "features": [
+        "Button Fly",
+        "Straight Fit",
+        "Classic Denim"
+      ],
+      "specifications": {
+        "weight": "650g",
+        "sizes": [
+          "30",
+          "32",
+          "34",
+          "36"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "32",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-501-original-jeans-edition-013-white-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-501-original-jeans-edition-013-white-side.jpg"
+          },
+          {
+            "imageUrl": "patagonia-501-original-jeans-edition-013-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "34",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-501-original-jeans-edition-013-sand-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-501-original-jeans-edition-013-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0014",
+    "productBrand": "Herschel",
+    "productBrandLogo": "herschel-logo.png",
+    "productName": "Herschel Tech Fleece Hoodie - Edition 014",
+    "price": 7745.0,
+    "stockAvailability": true,
+    "productImage": "herschel-tech-fleece-hoodie-edition-014-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Herschel",
+      "category": "Apparel",
+      "material": "Cotton Blend",
+      "features": [
+        "Premium Fleece",
+        "Adjustable Hood",
+        "Kangaroo Pocket"
+      ],
+      "specifications": {
+        "weight": "590g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-tech-fleece-hoodie-edition-014-olive-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-tech-fleece-hoodie-edition-014-olive-side.jpg"
+          },
+          {
+            "imageUrl": "herschel-tech-fleece-hoodie-edition-014-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-tech-fleece-hoodie-edition-014-black-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-tech-fleece-hoodie-edition-014-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0015",
+    "productBrand": "Ray-Ban",
+    "productBrandLogo": "rayban-logo.png",
+    "productName": "Ray-Ban Dri-FIT Training Tee - Edition 015",
+    "price": 2495.0,
+    "stockAvailability": true,
+    "productImage": "ray-ban-dri-fit-training-tee-edition-015-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Ray-Ban",
+      "category": "Apparel",
+      "material": "Polyester",
+      "features": [
+        "Moisture Wicking",
+        "Lightweight",
+        "Crew Neck"
+      ],
+      "specifications": {
+        "weight": "180g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-dri-fit-training-tee-edition-015-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-dri-fit-training-tee-edition-015-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-dri-fit-training-tee-edition-015-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-dri-fit-training-tee-edition-015-blue-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-dri-fit-training-tee-edition-015-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0016",
+    "productBrand": "Casio",
+    "productBrandLogo": "casio-logo.png",
+    "productName": "Casio Windrunner Jacket - Edition 016",
+    "price": 8120.0,
+    "stockAvailability": true,
+    "productImage": "casio-windrunner-jacket-edition-016-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Casio",
+      "category": "Apparel",
+      "material": "Polyester",
+      "features": [
+        "Water Resistant",
+        "Packable Hood",
+        "Mesh Lining"
+      ],
+      "specifications": {
+        "weight": "390g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-windrunner-jacket-edition-016-black-front.jpg"
+          },
+          {
+            "imageUrl": "casio-windrunner-jacket-edition-016-black-side.jpg"
+          },
+          {
+            "imageUrl": "casio-windrunner-jacket-edition-016-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-windrunner-jacket-edition-016-white-front.jpg"
+          },
+          {
+            "imageUrl": "casio-windrunner-jacket-edition-016-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0017",
+    "productBrand": "JBL",
+    "productBrandLogo": "jbl-logo.png",
+    "productName": "JBL Oxford Button-Down Shirt - Edition 017",
+    "price": 3240.0,
+    "stockAvailability": true,
+    "productImage": "jbl-oxford-button-down-shirt-edition-017-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "JBL",
+      "category": "Apparel",
+      "material": "Cotton",
+      "features": [
+        "Button-Down Collar",
+        "Regular Fit",
+        "Breathable Cotton"
+      ],
+      "specifications": {
+        "weight": "260g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-oxford-button-down-shirt-edition-017-navy-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-oxford-button-down-shirt-edition-017-navy-side.jpg"
+          },
+          {
+            "imageUrl": "jbl-oxford-button-down-shirt-edition-017-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-oxford-button-down-shirt-edition-017-grey-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-oxford-button-down-shirt-edition-017-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0018",
+    "productBrand": "Sony",
+    "productBrandLogo": "sony-logo.png",
+    "productName": "Sony Relaxed Fit Overshirt - Edition 018",
+    "price": 2674.0,
+    "stockAvailability": true,
+    "productImage": "sony-relaxed-fit-overshirt-edition-018-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Sony",
+      "category": "Apparel",
+      "material": "Cotton Blend",
+      "features": [
+        "Relaxed Fit",
+        "Chest Pockets",
+        "Button Front"
+      ],
+      "specifications": {
+        "weight": "420g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-relaxed-fit-overshirt-edition-018-white-front.jpg"
+          },
+          {
+            "imageUrl": "sony-relaxed-fit-overshirt-edition-018-white-side.jpg"
+          },
+          {
+            "imageUrl": "sony-relaxed-fit-overshirt-edition-018-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-relaxed-fit-overshirt-edition-018-sand-front.jpg"
+          },
+          {
+            "imageUrl": "sony-relaxed-fit-overshirt-edition-018-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0019",
+    "productBrand": "Logitech",
+    "productBrandLogo": "logitech-logo.png",
+    "productName": "Logitech Running Shorts - Edition 019",
+    "price": 2799.0,
+    "stockAvailability": true,
+    "productImage": "logitech-running-shorts-edition-019-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Logitech",
+      "category": "Apparel",
+      "material": "Polyester",
+      "features": [
+        "Quick Dry",
+        "Elastic Waist",
+        "Lightweight"
+      ],
+      "specifications": {
+        "weight": "190g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-running-shorts-edition-019-olive-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-running-shorts-edition-019-olive-side.jpg"
+          },
+          {
+            "imageUrl": "logitech-running-shorts-edition-019-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "logitech-running-shorts-edition-019-black-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-running-shorts-edition-019-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0020",
+    "productBrand": "Anker",
+    "productBrandLogo": "anker-logo.png",
+    "productName": "Anker Fleece Crew Sweatshirt - Edition 020",
+    "price": 4624.0,
+    "stockAvailability": true,
+    "productImage": "anker-fleece-crew-sweatshirt-edition-020-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Anker",
+      "category": "Apparel",
+      "material": "Cotton Blend",
+      "features": [
+        "Brushed Interior",
+        "Ribbed Details",
+        "Regular Fit"
+      ],
+      "specifications": {
+        "weight": "510g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-fleece-crew-sweatshirt-edition-020-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "anker-fleece-crew-sweatshirt-edition-020-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "anker-fleece-crew-sweatshirt-edition-020-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-fleece-crew-sweatshirt-edition-020-blue-front.jpg"
+          },
+          {
+            "imageUrl": "anker-fleece-crew-sweatshirt-edition-020-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0021",
+    "productBrand": "Nike",
+    "productBrandLogo": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "productName": "Nike Heritage 86 Cap - Edition 021",
+    "price": 2545.0,
+    "stockAvailability": true,
+    "productImage": "nike-heritage-86-cap-edition-021-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Nike",
+      "category": "Accessories",
+      "material": "Cotton Twill",
+      "features": [
+        "Adjustable Strap",
+        "Curved Brim",
+        "Embroidered Logo"
+      ],
+      "specifications": {
+        "weight": "95g",
+        "sizes": [
+          "S/M",
+          "M/L"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "M/L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-heritage-86-cap-edition-021-black-front.jpg"
+          },
+          {
+            "imageUrl": "nike-heritage-86-cap-edition-021-black-side.jpg"
+          },
+          {
+            "imageUrl": "nike-heritage-86-cap-edition-021-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "M/L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-heritage-86-cap-edition-021-white-front.jpg"
+          },
+          {
+            "imageUrl": "nike-heritage-86-cap-edition-021-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0022",
+    "productBrand": "Adidas",
+    "productBrandLogo": "https://logos-world.net/wp-content/uploads/2020/06/Adidas-Logo.png",
+    "productName": "Adidas Classic Backpack - Edition 022",
+    "price": 4999.0,
+    "stockAvailability": true,
+    "productImage": "adidas-classic-backpack-edition-022-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Adidas",
+      "category": "Accessories",
+      "material": "Recycled Polyester",
+      "features": [
+        "Laptop Sleeve",
+        "Water Bottle Pocket",
+        "Padded Straps"
+      ],
+      "specifications": {
+        "weight": "520g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-classic-backpack-edition-022-navy-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-classic-backpack-edition-022-navy-side.jpg"
+          },
+          {
+            "imageUrl": "adidas-classic-backpack-edition-022-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-classic-backpack-edition-022-grey-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-classic-backpack-edition-022-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0023",
+    "productBrand": "Puma",
+    "productBrandLogo": "puma-logo.png",
+    "productName": "Puma Travel Duffle Bag - Edition 023",
+    "price": 4624.0,
+    "stockAvailability": false,
+    "productImage": "puma-travel-duffle-bag-edition-023-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Puma",
+      "category": "Accessories",
+      "material": "Polyester",
+      "features": [
+        "Shoe Compartment",
+        "Adjustable Strap",
+        "Water Resistant"
+      ],
+      "specifications": {
+        "weight": "580g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-travel-duffle-bag-edition-023-white-front.jpg"
+          },
+          {
+            "imageUrl": "puma-travel-duffle-bag-edition-023-white-side.jpg"
+          },
+          {
+            "imageUrl": "puma-travel-duffle-bag-edition-023-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-travel-duffle-bag-edition-023-sand-front.jpg"
+          },
+          {
+            "imageUrl": "puma-travel-duffle-bag-edition-023-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0024",
+    "productBrand": "New Balance",
+    "productBrandLogo": "new-balance-logo.png",
+    "productName": "New Balance Leather Bifold Wallet - Edition 024",
+    "price": 3745.0,
+    "stockAvailability": true,
+    "productImage": "new-balance-leather-bifold-wallet-edition-024-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "New Balance",
+      "category": "Accessories",
+      "material": "Leather",
+      "features": [
+        "Card Slots",
+        "ID Window",
+        "Bifold Design"
+      ],
+      "specifications": {
+        "weight": "105g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-leather-bifold-wallet-edition-024-olive-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-leather-bifold-wallet-edition-024-olive-side.jpg"
+          },
+          {
+            "imageUrl": "new-balance-leather-bifold-wallet-edition-024-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-leather-bifold-wallet-edition-024-black-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-leather-bifold-wallet-edition-024-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0025",
+    "productBrand": "ASICS",
+    "productBrandLogo": "asics-logo.png",
+    "productName": "ASICS Vintage Digital Watch - Edition 025",
+    "price": 3870.0,
+    "stockAvailability": true,
+    "productImage": "asics-vintage-digital-watch-edition-025-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "ASICS",
+      "category": "Accessories",
+      "material": "Resin and Stainless Steel",
+      "features": [
+        "Digital Display",
+        "Daily Alarm",
+        "Water Resistant"
+      ],
+      "specifications": {
+        "weight": "52g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-vintage-digital-watch-edition-025-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "asics-vintage-digital-watch-edition-025-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "asics-vintage-digital-watch-edition-025-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-vintage-digital-watch-edition-025-blue-front.jpg"
+          },
+          {
+            "imageUrl": "asics-vintage-digital-watch-edition-025-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0026",
+    "productBrand": "Reebok",
+    "productBrandLogo": "reebok-logo.png",
+    "productName": "Reebok Wayfarer Sunglasses - Edition 026",
+    "price": 9490.0,
+    "stockAvailability": true,
+    "productImage": "reebok-wayfarer-sunglasses-edition-026-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Reebok",
+      "category": "Accessories",
+      "material": "Acetate",
+      "features": [
+        "UV Protection",
+        "Classic Frame",
+        "Scratch Resistant"
+      ],
+      "specifications": {
+        "weight": "45g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-wayfarer-sunglasses-edition-026-black-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-wayfarer-sunglasses-edition-026-black-side.jpg"
+          },
+          {
+            "imageUrl": "reebok-wayfarer-sunglasses-edition-026-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-wayfarer-sunglasses-edition-026-white-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-wayfarer-sunglasses-edition-026-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0027",
+    "productBrand": "Converse",
+    "productBrandLogo": "converse-logo.png",
+    "productName": "Converse Everyday Crew Socks - Edition 027",
+    "price": 1920.0,
+    "stockAvailability": true,
+    "productImage": "converse-everyday-crew-socks-edition-027-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Converse",
+      "category": "Accessories",
+      "material": "Cotton Blend",
+      "features": [
+        "Cushioned Sole",
+        "Arch Support",
+        "Moisture Management"
+      ],
+      "specifications": {
+        "weight": "90g",
+        "sizes": [
+          "S",
+          "M",
+          "L"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-everyday-crew-socks-edition-027-navy-front.jpg"
+          },
+          {
+            "imageUrl": "converse-everyday-crew-socks-edition-027-navy-side.jpg"
+          },
+          {
+            "imageUrl": "converse-everyday-crew-socks-edition-027-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-everyday-crew-socks-edition-027-grey-front.jpg"
+          },
+          {
+            "imageUrl": "converse-everyday-crew-socks-edition-027-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0028",
+    "productBrand": "Vans",
+    "productBrandLogo": "vans-logo.png",
+    "productName": "Vans Laptop Sleeve 15.6-inch - Edition 028",
+    "price": 1649.0,
+    "stockAvailability": true,
+    "productImage": "vans-laptop-sleeve-15-6-inch-edition-028-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Vans",
+      "category": "Accessories",
+      "material": "Neoprene",
+      "features": [
+        "Padded Interior",
+        "Slim Profile",
+        "Zipper Closure"
+      ],
+      "specifications": {
+        "weight": "220g",
+        "sizes": [
+          "15.6 inch"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "15.6 inch",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-laptop-sleeve-15-6-inch-edition-028-white-front.jpg"
+          },
+          {
+            "imageUrl": "vans-laptop-sleeve-15-6-inch-edition-028-white-side.jpg"
+          },
+          {
+            "imageUrl": "vans-laptop-sleeve-15-6-inch-edition-028-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "15.6 inch",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "vans-laptop-sleeve-15-6-inch-edition-028-sand-front.jpg"
+          },
+          {
+            "imageUrl": "vans-laptop-sleeve-15-6-inch-edition-028-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0029",
+    "productBrand": "Levi's",
+    "productBrandLogo": "levis-logo.png",
+    "productName": "Levi's Tune 770NC Headphones - Edition 029",
+    "price": 7999.0,
+    "stockAvailability": true,
+    "productImage": "levi-s-tune-770nc-headphones-edition-029-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Levi's",
+      "category": "Electronics",
+      "material": "Plastic and Fabric",
+      "features": [
+        "Adaptive Noise Cancelling",
+        "Bluetooth",
+        "Long Battery Life"
+      ],
+      "specifications": {
+        "weight": "232g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-tune-770nc-headphones-edition-029-olive-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-tune-770nc-headphones-edition-029-olive-side.jpg"
+          },
+          {
+            "imageUrl": "levi-s-tune-770nc-headphones-edition-029-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-tune-770nc-headphones-edition-029-black-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-tune-770nc-headphones-edition-029-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0030",
+    "productBrand": "Uniqlo",
+    "productBrandLogo": "uniqlo-logo.png",
+    "productName": "Uniqlo MX Master 3S Mouse - Edition 030",
+    "price": 10120.0,
+    "stockAvailability": true,
+    "productImage": "uniqlo-mx-master-3s-mouse-edition-030-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Uniqlo",
+      "category": "Electronics",
+      "material": "Recycled Plastic",
+      "features": [
+        "8K DPI Sensor",
+        "Quiet Clicks",
+        "Multi-Device"
+      ],
+      "specifications": {
+        "weight": "141g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-mx-master-3s-mouse-edition-030-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-mx-master-3s-mouse-edition-030-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-mx-master-3s-mouse-edition-030-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-mx-master-3s-mouse-edition-030-blue-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-mx-master-3s-mouse-edition-030-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0031",
+    "productBrand": "The North Face",
+    "productBrandLogo": "north-face-logo.png",
+    "productName": "The North Face Portable Bluetooth Speaker - Edition 031",
+    "price": 6249.0,
+    "stockAvailability": true,
+    "productImage": "the-north-face-portable-bluetooth-speaker-edition-031-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "The North Face",
+      "category": "Electronics",
+      "material": "Fabric and Plastic",
+      "features": [
+        "Water Resistant",
+        "Portable Design",
+        "Rich Sound"
+      ],
+      "specifications": {
+        "weight": "550g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-portable-bluetooth-speaker-edition-031-black-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-portable-bluetooth-speaker-edition-031-black-side.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-portable-bluetooth-speaker-edition-031-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-portable-bluetooth-speaker-edition-031-white-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-portable-bluetooth-speaker-edition-031-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0032",
+    "productBrand": "Columbia",
+    "productBrandLogo": "columbia-logo.png",
+    "productName": "Columbia Wireless Earbuds - Edition 032",
+    "price": 5374.0,
+    "stockAvailability": true,
+    "productImage": "columbia-wireless-earbuds-edition-032-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Columbia",
+      "category": "Electronics",
+      "material": "Plastic",
+      "features": [
+        "Noise Reduction",
+        "Touch Controls",
+        "Charging Case"
+      ],
+      "specifications": {
+        "weight": "45g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-wireless-earbuds-edition-032-navy-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-wireless-earbuds-edition-032-navy-side.jpg"
+          },
+          {
+            "imageUrl": "columbia-wireless-earbuds-edition-032-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-wireless-earbuds-edition-032-grey-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-wireless-earbuds-edition-032-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0033",
+    "productBrand": "Patagonia",
+    "productBrandLogo": "patagonia-logo.png",
+    "productName": "Patagonia USB-C Power Bank - Edition 033",
+    "price": 3499.0,
+    "stockAvailability": true,
+    "productImage": "patagonia-usb-c-power-bank-edition-033-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Patagonia",
+      "category": "Electronics",
+      "material": "Aluminium",
+      "features": [
+        "Fast Charging",
+        "Dual Output",
+        "LED Indicator"
+      ],
+      "specifications": {
+        "weight": "440g",
+        "sizes": [
+          "10000mAh"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "10000mAh",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-usb-c-power-bank-edition-033-white-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-usb-c-power-bank-edition-033-white-side.jpg"
+          },
+          {
+            "imageUrl": "patagonia-usb-c-power-bank-edition-033-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "10000mAh",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-usb-c-power-bank-edition-033-sand-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-usb-c-power-bank-edition-033-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0034",
+    "productBrand": "Herschel",
+    "productBrandLogo": "herschel-logo.png",
+    "productName": "Herschel Multi-Device Keyboard - Edition 034",
+    "price": 4120.0,
+    "stockAvailability": false,
+    "productImage": "herschel-multi-device-keyboard-edition-034-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Herschel",
+      "category": "Electronics",
+      "material": "Plastic",
+      "features": [
+        "Bluetooth",
+        "Compact Layout",
+        "Multi-OS"
+      ],
+      "specifications": {
+        "weight": "423g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-multi-device-keyboard-edition-034-olive-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-multi-device-keyboard-edition-034-olive-side.jpg"
+          },
+          {
+            "imageUrl": "herschel-multi-device-keyboard-edition-034-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-multi-device-keyboard-edition-034-black-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-multi-device-keyboard-edition-034-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0035",
+    "productBrand": "Ray-Ban",
+    "productBrandLogo": "rayban-logo.png",
+    "productName": "Ray-Ban Portable SSD 1TB - Edition 035",
+    "price": 11749.0,
+    "stockAvailability": true,
+    "productImage": "ray-ban-portable-ssd-1tb-edition-035-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Ray-Ban",
+      "category": "Electronics",
+      "material": "Aluminium",
+      "features": [
+        "USB 3.2",
+        "Compact Design",
+        "Hardware Encryption"
+      ],
+      "specifications": {
+        "weight": "58g",
+        "sizes": [
+          "1TB"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "1TB",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-portable-ssd-1tb-edition-035-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-portable-ssd-1tb-edition-035-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-portable-ssd-1tb-edition-035-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "1TB",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-portable-ssd-1tb-edition-035-blue-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-portable-ssd-1tb-edition-035-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0036",
+    "productBrand": "Casio",
+    "productBrandLogo": "casio-logo.png",
+    "productName": "Casio USB-C Fast Charger - Edition 036",
+    "price": 1999.0,
+    "stockAvailability": true,
+    "productImage": "casio-usb-c-fast-charger-edition-036-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Casio",
+      "category": "Electronics",
+      "material": "Plastic",
+      "features": [
+        "Power Delivery",
+        "Compact Design",
+        "Overheat Protection"
+      ],
+      "specifications": {
+        "weight": "85g",
+        "sizes": [
+          "30W"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "30W",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-usb-c-fast-charger-edition-036-black-front.jpg"
+          },
+          {
+            "imageUrl": "casio-usb-c-fast-charger-edition-036-black-side.jpg"
+          },
+          {
+            "imageUrl": "casio-usb-c-fast-charger-edition-036-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "30W",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-usb-c-fast-charger-edition-036-white-front.jpg"
+          },
+          {
+            "imageUrl": "casio-usb-c-fast-charger-edition-036-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0037",
+    "productBrand": "JBL",
+    "productBrandLogo": "jbl-logo.png",
+    "productName": "JBL Smart Fitness Band - Edition 037",
+    "price": 3624.0,
+    "stockAvailability": true,
+    "productImage": "jbl-smart-fitness-band-edition-037-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "JBL",
+      "category": "Electronics",
+      "material": "Aluminium and TPU",
+      "features": [
+        "AMOLED Display",
+        "Fitness Tracking",
+        "Long Battery Life"
+      ],
+      "specifications": {
+        "weight": "27g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-smart-fitness-band-edition-037-navy-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-smart-fitness-band-edition-037-navy-side.jpg"
+          },
+          {
+            "imageUrl": "jbl-smart-fitness-band-edition-037-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "One Size",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "jbl-smart-fitness-band-edition-037-grey-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-smart-fitness-band-edition-037-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0038",
+    "productBrand": "Sony",
+    "productBrandLogo": "sony-logo.png",
+    "productName": "Sony Wireless Gaming Headset - Edition 038",
+    "price": 6245.0,
+    "stockAvailability": true,
+    "productImage": "sony-wireless-gaming-headset-edition-038-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Sony",
+      "category": "Electronics",
+      "material": "Plastic and Fabric",
+      "features": [
+        "Low-Latency Audio",
+        "Built-In Microphone",
+        "Comfort Fit"
+      ],
+      "specifications": {
+        "weight": "265g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-wireless-gaming-headset-edition-038-white-front.jpg"
+          },
+          {
+            "imageUrl": "sony-wireless-gaming-headset-edition-038-white-side.jpg"
+          },
+          {
+            "imageUrl": "sony-wireless-gaming-headset-edition-038-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-wireless-gaming-headset-edition-038-sand-front.jpg"
+          },
+          {
+            "imageUrl": "sony-wireless-gaming-headset-edition-038-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0039",
+    "productBrand": "Logitech",
+    "productBrandLogo": "logitech-logo.png",
+    "productName": "Logitech Smart LED Bulb - Edition 039",
+    "price": 1374.0,
+    "stockAvailability": true,
+    "productImage": "logitech-smart-led-bulb-edition-039-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Logitech",
+      "category": "Home",
+      "material": "Glass and Plastic",
+      "features": [
+        "Dimmable",
+        "App Control",
+        "Warm and Cool White"
+      ],
+      "specifications": {
+        "weight": "72g",
+        "sizes": [
+          "E27"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "E27",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-smart-led-bulb-edition-039-olive-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-smart-led-bulb-edition-039-olive-side.jpg"
+          },
+          {
+            "imageUrl": "logitech-smart-led-bulb-edition-039-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "E27",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-smart-led-bulb-edition-039-black-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-smart-led-bulb-edition-039-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0040",
+    "productBrand": "Anker",
+    "productBrandLogo": "anker-logo.png",
+    "productName": "Anker Insulated Water Bottle - Edition 040",
+    "price": 1799.0,
+    "stockAvailability": true,
+    "productImage": "anker-insulated-water-bottle-edition-040-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Anker",
+      "category": "Home",
+      "material": "Stainless Steel",
+      "features": [
+        "Double Wall",
+        "Leak Resistant",
+        "Reusable"
+      ],
+      "specifications": {
+        "weight": "310g",
+        "sizes": [
+          "750ml"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "750ml",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-insulated-water-bottle-edition-040-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "anker-insulated-water-bottle-edition-040-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "anker-insulated-water-bottle-edition-040-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "750ml",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-insulated-water-bottle-edition-040-blue-front.jpg"
+          },
+          {
+            "imageUrl": "anker-insulated-water-bottle-edition-040-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0041",
+    "productBrand": "Nike",
+    "productBrandLogo": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "productName": "Nike Table Lamp - Edition 041",
+    "price": 2624.0,
+    "stockAvailability": true,
+    "productImage": "nike-table-lamp-edition-041-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Nike",
+      "category": "Home",
+      "material": "Glass and Metal",
+      "features": [
+        "Diffused Light",
+        "Minimal Design",
+        "Tabletop Use"
+      ],
+      "specifications": {
+        "weight": "1800g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-table-lamp-edition-041-black-front.jpg"
+          },
+          {
+            "imageUrl": "nike-table-lamp-edition-041-black-side.jpg"
+          },
+          {
+            "imageUrl": "nike-table-lamp-edition-041-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-table-lamp-edition-041-white-front.jpg"
+          },
+          {
+            "imageUrl": "nike-table-lamp-edition-041-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0042",
+    "productBrand": "Adidas",
+    "productBrandLogo": "https://logos-world.net/wp-content/uploads/2020/06/Adidas-Logo.png",
+    "productName": "Adidas Air Fryer - Edition 042",
+    "price": 9749.0,
+    "stockAvailability": true,
+    "productImage": "adidas-air-fryer-edition-042-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Adidas",
+      "category": "Home",
+      "material": "Plastic and Metal",
+      "features": [
+        "Rapid Air Technology",
+        "Adjustable Timer",
+        "Non-Stick Basket"
+      ],
+      "specifications": {
+        "weight": "4100g",
+        "sizes": [
+          "4.1L"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "4.1L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-air-fryer-edition-042-navy-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-air-fryer-edition-042-navy-side.jpg"
+          },
+          {
+            "imageUrl": "adidas-air-fryer-edition-042-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "4.1L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-air-fryer-edition-042-grey-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-air-fryer-edition-042-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0043",
+    "productBrand": "Puma",
+    "productBrandLogo": "puma-logo.png",
+    "productName": "Puma Coffee Machine - Edition 043",
+    "price": 9990.0,
+    "stockAvailability": true,
+    "productImage": "puma-coffee-machine-edition-043-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Puma",
+      "category": "Home",
+      "material": "Plastic and Metal",
+      "features": [
+        "Compact Design",
+        "One-Touch Operation",
+        "Auto Shutoff"
+      ],
+      "specifications": {
+        "weight": "2300g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-coffee-machine-edition-043-white-front.jpg"
+          },
+          {
+            "imageUrl": "puma-coffee-machine-edition-043-white-side.jpg"
+          },
+          {
+            "imageUrl": "puma-coffee-machine-edition-043-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-coffee-machine-edition-043-sand-front.jpg"
+          },
+          {
+            "imageUrl": "puma-coffee-machine-edition-043-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0044",
+    "productBrand": "New Balance",
+    "productBrandLogo": "new-balance-logo.png",
+    "productName": "New Balance Mixer Grinder - Edition 044",
+    "price": 4124.0,
+    "stockAvailability": true,
+    "productImage": "new-balance-mixer-grinder-edition-044-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "New Balance",
+      "category": "Home",
+      "material": "Stainless Steel and Plastic",
+      "features": [
+        "Three Jars",
+        "Overload Protection",
+        "Steel Blades"
+      ],
+      "specifications": {
+        "weight": "3600g",
+        "sizes": [
+          "750W"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "750W",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-mixer-grinder-edition-044-olive-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-mixer-grinder-edition-044-olive-side.jpg"
+          },
+          {
+            "imageUrl": "new-balance-mixer-grinder-edition-044-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "750W",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-mixer-grinder-edition-044-black-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-mixer-grinder-edition-044-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0045",
+    "productBrand": "ASICS",
+    "productBrandLogo": "asics-logo.png",
+    "productName": "ASICS Desk Organizer - Edition 045",
+    "price": 1549.0,
+    "stockAvailability": false,
+    "productImage": "asics-desk-organizer-edition-045-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "ASICS",
+      "category": "Home",
+      "material": "Bamboo",
+      "features": [
+        "Multiple Compartments",
+        "Compact Design",
+        "Easy Clean"
+      ],
+      "specifications": {
+        "weight": "650g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-desk-organizer-edition-045-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "asics-desk-organizer-edition-045-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "asics-desk-organizer-edition-045-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-desk-organizer-edition-045-blue-front.jpg"
+          },
+          {
+            "imageUrl": "asics-desk-organizer-edition-045-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0046",
+    "productBrand": "Reebok",
+    "productBrandLogo": "reebok-logo.png",
+    "productName": "Reebok Glass Storage Set - Edition 046",
+    "price": 1874.0,
+    "stockAvailability": true,
+    "productImage": "reebok-glass-storage-set-edition-046-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Reebok",
+      "category": "Home",
+      "material": "Borosilicate Glass",
+      "features": [
+        "Heat Resistant",
+        "Odour Resistant",
+        "Dishwasher Safe"
+      ],
+      "specifications": {
+        "weight": "900g",
+        "sizes": [
+          "Set of 3"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "Set of 3",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-glass-storage-set-edition-046-black-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-glass-storage-set-edition-046-black-side.jpg"
+          },
+          {
+            "imageUrl": "reebok-glass-storage-set-edition-046-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "Set of 3",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "reebok-glass-storage-set-edition-046-white-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-glass-storage-set-edition-046-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0047",
+    "productBrand": "Converse",
+    "productBrandLogo": "converse-logo.png",
+    "productName": "Converse Yoga Mat 5mm - Edition 047",
+    "price": 1999.0,
+    "stockAvailability": true,
+    "productImage": "converse-yoga-mat-5mm-edition-047-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Converse",
+      "category": "Sports",
+      "material": "TPE",
+      "features": [
+        "Non-Slip",
+        "Cushioned",
+        "Easy Clean"
+      ],
+      "specifications": {
+        "weight": "850g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-yoga-mat-5mm-edition-047-navy-front.jpg"
+          },
+          {
+            "imageUrl": "converse-yoga-mat-5mm-edition-047-navy-side.jpg"
+          },
+          {
+            "imageUrl": "converse-yoga-mat-5mm-edition-047-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-yoga-mat-5mm-edition-047-grey-front.jpg"
+          },
+          {
+            "imageUrl": "converse-yoga-mat-5mm-edition-047-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0048",
+    "productBrand": "Vans",
+    "productBrandLogo": "vans-logo.png",
+    "productName": "Vans Resistance Bands Set - Edition 048",
+    "price": 1424.0,
+    "stockAvailability": true,
+    "productImage": "vans-resistance-bands-set-edition-048-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Vans",
+      "category": "Sports",
+      "material": "Latex",
+      "features": [
+        "Three Resistance Levels",
+        "Portable",
+        "Non-Slip"
+      ],
+      "specifications": {
+        "weight": "350g",
+        "sizes": [
+          "Light",
+          "Medium",
+          "Heavy"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "Medium",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-resistance-bands-set-edition-048-white-front.jpg"
+          },
+          {
+            "imageUrl": "vans-resistance-bands-set-edition-048-white-side.jpg"
+          },
+          {
+            "imageUrl": "vans-resistance-bands-set-edition-048-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "Heavy",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-resistance-bands-set-edition-048-sand-front.jpg"
+          },
+          {
+            "imageUrl": "vans-resistance-bands-set-edition-048-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0049",
+    "productBrand": "Levi's",
+    "productBrandLogo": "levis-logo.png",
+    "productName": "Levi's Badminton Racket - Edition 049",
+    "price": 4749.0,
+    "stockAvailability": true,
+    "productImage": "levi-s-badminton-racket-edition-049-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Levi's",
+      "category": "Sports",
+      "material": "Graphite",
+      "features": [
+        "Isometric Head",
+        "Lightweight Frame",
+        "Flexible Shaft"
+      ],
+      "specifications": {
+        "weight": "78g",
+        "sizes": [
+          "G4"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "G4",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-badminton-racket-edition-049-olive-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-badminton-racket-edition-049-olive-side.jpg"
+          },
+          {
+            "imageUrl": "levi-s-badminton-racket-edition-049-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "G4",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-badminton-racket-edition-049-black-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-badminton-racket-edition-049-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0050",
+    "productBrand": "Uniqlo",
+    "productBrandLogo": "uniqlo-logo.png",
+    "productName": "Uniqlo Training Football - Edition 050",
+    "price": 1499.0,
+    "stockAvailability": true,
+    "productImage": "uniqlo-training-football-edition-050-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Uniqlo",
+      "category": "Sports",
+      "material": "PU",
+      "features": [
+        "Machine Stitched",
+        "Textured Surface",
+        "Durable Bladder"
+      ],
+      "specifications": {
+        "weight": "430g",
+        "sizes": [
+          "5"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "5",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-training-football-edition-050-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-training-football-edition-050-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-training-football-edition-050-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "5",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-training-football-edition-050-blue-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-training-football-edition-050-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0051",
+    "productBrand": "The North Face",
+    "productBrandLogo": "north-face-logo.png",
+    "productName": "The North Face Basketball - Edition 051",
+    "price": 2124.0,
+    "stockAvailability": true,
+    "productImage": "the-north-face-basketball-edition-051-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "The North Face",
+      "category": "Sports",
+      "material": "Rubber",
+      "features": [
+        "Deep Channels",
+        "All-Surface Use",
+        "Durable Cover"
+      ],
+      "specifications": {
+        "weight": "600g",
+        "sizes": [
+          "7"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-basketball-edition-051-black-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-basketball-edition-051-black-side.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-basketball-edition-051-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-basketball-edition-051-white-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-basketball-edition-051-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0052",
+    "productBrand": "Columbia",
+    "productBrandLogo": "columbia-logo.png",
+    "productName": "Columbia Air Jordan 1 Retro - Edition 052",
+    "price": 13249.0,
+    "stockAvailability": true,
+    "productImage": "columbia-air-jordan-1-retro-edition-052-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Columbia",
+      "category": "Footwear",
+      "material": "Leather",
+      "features": [
+        "Air Cushioning",
+        "Durable",
+        "High-Top Design"
+      ],
+      "specifications": {
+        "weight": "450g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-air-jordan-1-retro-edition-052-navy-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-air-jordan-1-retro-edition-052-navy-side.jpg"
+          },
+          {
+            "imageUrl": "columbia-air-jordan-1-retro-edition-052-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-air-jordan-1-retro-edition-052-grey-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-air-jordan-1-retro-edition-052-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0053",
+    "productBrand": "Patagonia",
+    "productBrandLogo": "patagonia-logo.png",
+    "productName": "Patagonia Air Force 1 '07 - Edition 053",
+    "price": 9370.0,
+    "stockAvailability": true,
+    "productImage": "patagonia-air-force-1-07-edition-053-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Patagonia",
+      "category": "Footwear",
+      "material": "Leather",
+      "features": [
+        "Foam Midsole",
+        "Perforated Toe",
+        "Classic Silhouette"
+      ],
+      "specifications": {
+        "weight": "420g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-air-force-1-07-edition-053-white-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-air-force-1-07-edition-053-white-side.jpg"
+          },
+          {
+            "imageUrl": "patagonia-air-force-1-07-edition-053-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-air-force-1-07-edition-053-sand-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-air-force-1-07-edition-053-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0054",
+    "productBrand": "Herschel",
+    "productBrandLogo": "herschel-logo.png",
+    "productName": "Herschel Dunk Low - Edition 054",
+    "price": 10195.0,
+    "stockAvailability": true,
+    "productImage": "herschel-dunk-low-edition-054-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Herschel",
+      "category": "Footwear",
+      "material": "Leather",
+      "features": [
+        "Padded Collar",
+        "Rubber Outsole",
+        "Low-Top Design"
+      ],
+      "specifications": {
+        "weight": "390g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-dunk-low-edition-054-olive-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-dunk-low-edition-054-olive-side.jpg"
+          },
+          {
+            "imageUrl": "herschel-dunk-low-edition-054-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-dunk-low-edition-054-black-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-dunk-low-edition-054-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0055",
+    "productBrand": "Ray-Ban",
+    "productBrandLogo": "rayban-logo.png",
+    "productName": "Ray-Ban Pegasus 41 - Edition 055",
+    "price": 12520.0,
+    "stockAvailability": true,
+    "productImage": "ray-ban-pegasus-41-edition-055-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Ray-Ban",
+      "category": "Footwear",
+      "material": "Engineered Mesh",
+      "features": [
+        "Responsive Cushioning",
+        "Breathable Mesh",
+        "Lightweight"
+      ],
+      "specifications": {
+        "weight": "285g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-pegasus-41-edition-055-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-pegasus-41-edition-055-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-pegasus-41-edition-055-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "9",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "ray-ban-pegasus-41-edition-055-blue-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-pegasus-41-edition-055-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0056",
+    "productBrand": "Casio",
+    "productBrandLogo": "casio-logo.png",
+    "productName": "Casio Metcon 9 - Edition 056",
+    "price": 12745.0,
+    "stockAvailability": false,
+    "productImage": "casio-metcon-9-edition-056-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Casio",
+      "category": "Footwear",
+      "material": "Synthetic",
+      "features": [
+        "Stable Heel",
+        "Training Support",
+        "Durable Outsole"
+      ],
+      "specifications": {
+        "weight": "380g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-metcon-9-edition-056-black-front.jpg"
+          },
+          {
+            "imageUrl": "casio-metcon-9-edition-056-black-side.jpg"
+          },
+          {
+            "imageUrl": "casio-metcon-9-edition-056-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-metcon-9-edition-056-white-front.jpg"
+          },
+          {
+            "imageUrl": "casio-metcon-9-edition-056-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0057",
+    "productBrand": "JBL",
+    "productBrandLogo": "jbl-logo.png",
+    "productName": "JBL Samba OG - Edition 057",
+    "price": 10999.0,
+    "stockAvailability": true,
+    "productImage": "jbl-samba-og-edition-057-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "JBL",
+      "category": "Footwear",
+      "material": "Leather and Suede",
+      "features": [
+        "Suede Overlay",
+        "Gum Sole",
+        "Low-Profile Fit"
+      ],
+      "specifications": {
+        "weight": "320g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-samba-og-edition-057-navy-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-samba-og-edition-057-navy-side.jpg"
+          },
+          {
+            "imageUrl": "jbl-samba-og-edition-057-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-samba-og-edition-057-grey-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-samba-og-edition-057-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0058",
+    "productBrand": "Sony",
+    "productBrandLogo": "sony-logo.png",
+    "productName": "Sony Ultraboost Light - Edition 058",
+    "price": 18124.0,
+    "stockAvailability": true,
+    "productImage": "sony-ultraboost-light-edition-058-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Sony",
+      "category": "Footwear",
+      "material": "Primeknit",
+      "features": [
+        "BOOST Cushioning",
+        "Primeknit Upper",
+        "Energy Return"
+      ],
+      "specifications": {
+        "weight": "299g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-ultraboost-light-edition-058-white-front.jpg"
+          },
+          {
+            "imageUrl": "sony-ultraboost-light-edition-058-white-side.jpg"
+          },
+          {
+            "imageUrl": "sony-ultraboost-light-edition-058-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-ultraboost-light-edition-058-sand-front.jpg"
+          },
+          {
+            "imageUrl": "sony-ultraboost-light-edition-058-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0059",
+    "productBrand": "Logitech",
+    "productBrandLogo": "logitech-logo.png",
+    "productName": "Logitech 574 Core - Edition 059",
+    "price": 10249.0,
+    "stockAvailability": true,
+    "productImage": "logitech-574-core-edition-059-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Logitech",
+      "category": "Footwear",
+      "material": "Suede and Mesh",
+      "features": [
+        "ENCAP Cushioning",
+        "Suede Overlay",
+        "Classic Runner"
+      ],
+      "specifications": {
+        "weight": "340g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-574-core-edition-059-olive-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-574-core-edition-059-olive-side.jpg"
+          },
+          {
+            "imageUrl": "logitech-574-core-edition-059-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-574-core-edition-059-black-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-574-core-edition-059-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0060",
+    "productBrand": "Anker",
+    "productBrandLogo": "anker-logo.png",
+    "productName": "Anker GEL-Kayano 31 - Edition 060",
+    "price": 17374.0,
+    "stockAvailability": true,
+    "productImage": "anker-gel-kayano-31-edition-060-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Anker",
+      "category": "Footwear",
+      "material": "Engineered Mesh",
+      "features": [
+        "PureGEL",
+        "FF BLAST PLUS",
+        "Stability Support"
+      ],
+      "specifications": {
+        "weight": "305g",
+        "sizes": [
+          7,
+          8,
+          9,
+          10,
+          11
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-gel-kayano-31-edition-060-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "anker-gel-kayano-31-edition-060-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "anker-gel-kayano-31-edition-060-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "9",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-gel-kayano-31-edition-060-blue-front.jpg"
+          },
+          {
+            "imageUrl": "anker-gel-kayano-31-edition-060-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0061",
+    "productBrand": "Nike",
+    "productBrandLogo": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "productName": "Nike Club C 85 - Edition 061",
+    "price": 7499.0,
+    "stockAvailability": true,
+    "productImage": "nike-club-c-85-edition-061-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Nike",
+      "category": "Footwear",
+      "material": "Leather",
+      "features": [
+        "EVA Midsole",
+        "Soft Leather",
+        "Minimal Design"
+      ],
+      "specifications": {
+        "weight": "350g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-club-c-85-edition-061-black-front.jpg"
+          },
+          {
+            "imageUrl": "nike-club-c-85-edition-061-black-side.jpg"
+          },
+          {
+            "imageUrl": "nike-club-c-85-edition-061-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-club-c-85-edition-061-white-front.jpg"
+          },
+          {
+            "imageUrl": "nike-club-c-85-edition-061-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0062",
+    "productBrand": "Adidas",
+    "productBrandLogo": "https://logos-world.net/wp-content/uploads/2020/06/Adidas-Logo.png",
+    "productName": "Adidas Chuck 70 High Top - Edition 062",
+    "price": 8124.0,
+    "stockAvailability": true,
+    "productImage": "adidas-chuck-70-high-top-edition-062-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Adidas",
+      "category": "Footwear",
+      "material": "Canvas",
+      "features": [
+        "OrthoLite Cushioning",
+        "Canvas Upper",
+        "Vintage Details"
+      ],
+      "specifications": {
+        "weight": "420g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-chuck-70-high-top-edition-062-navy-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-chuck-70-high-top-edition-062-navy-side.jpg"
+          },
+          {
+            "imageUrl": "adidas-chuck-70-high-top-edition-062-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-chuck-70-high-top-edition-062-grey-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-chuck-70-high-top-edition-062-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0063",
+    "productBrand": "Puma",
+    "productBrandLogo": "puma-logo.png",
+    "productName": "Puma Old Skool - Edition 063",
+    "price": 6749.0,
+    "stockAvailability": true,
+    "productImage": "puma-old-skool-edition-063-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Puma",
+      "category": "Footwear",
+      "material": "Canvas and Suede",
+      "features": [
+        "Waffle Outsole",
+        "Padded Collar",
+        "Side Stripe"
+      ],
+      "specifications": {
+        "weight": "380g",
+        "sizes": [
+          6,
+          7,
+          8,
+          9,
+          10
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "7",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-old-skool-edition-063-white-front.jpg"
+          },
+          {
+            "imageUrl": "puma-old-skool-edition-063-white-side.jpg"
+          },
+          {
+            "imageUrl": "puma-old-skool-edition-063-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "8",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-old-skool-edition-063-sand-front.jpg"
+          },
+          {
+            "imageUrl": "puma-old-skool-edition-063-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0064",
+    "productBrand": "New Balance",
+    "productBrandLogo": "new-balance-logo.png",
+    "productName": "New Balance 501 Original Jeans - Edition 064",
+    "price": 4999.0,
+    "stockAvailability": true,
+    "productImage": "new-balance-501-original-jeans-edition-064-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "New Balance",
+      "category": "Apparel",
+      "material": "Denim",
+      "features": [
+        "Button Fly",
+        "Straight Fit",
+        "Classic Denim"
+      ],
+      "specifications": {
+        "weight": "650g",
+        "sizes": [
+          "30",
+          "32",
+          "34",
+          "36"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "32",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-501-original-jeans-edition-064-olive-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-501-original-jeans-edition-064-olive-side.jpg"
+          },
+          {
+            "imageUrl": "new-balance-501-original-jeans-edition-064-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "34",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "new-balance-501-original-jeans-edition-064-black-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-501-original-jeans-edition-064-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0065",
+    "productBrand": "ASICS",
+    "productBrandLogo": "asics-logo.png",
+    "productName": "ASICS Tech Fleece Hoodie - Edition 065",
+    "price": 7120.0,
+    "stockAvailability": true,
+    "productImage": "asics-tech-fleece-hoodie-edition-065-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "ASICS",
+      "category": "Apparel",
+      "material": "Cotton Blend",
+      "features": [
+        "Premium Fleece",
+        "Adjustable Hood",
+        "Kangaroo Pocket"
+      ],
+      "specifications": {
+        "weight": "590g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-tech-fleece-hoodie-edition-065-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "asics-tech-fleece-hoodie-edition-065-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "asics-tech-fleece-hoodie-edition-065-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-tech-fleece-hoodie-edition-065-blue-front.jpg"
+          },
+          {
+            "imageUrl": "asics-tech-fleece-hoodie-edition-065-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0066",
+    "productBrand": "Reebok",
+    "productBrandLogo": "reebok-logo.png",
+    "productName": "Reebok Dri-FIT Training Tee - Edition 066",
+    "price": 2745.0,
+    "stockAvailability": true,
+    "productImage": "reebok-dri-fit-training-tee-edition-066-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Reebok",
+      "category": "Apparel",
+      "material": "Polyester",
+      "features": [
+        "Moisture Wicking",
+        "Lightweight",
+        "Crew Neck"
+      ],
+      "specifications": {
+        "weight": "180g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-dri-fit-training-tee-edition-066-black-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-dri-fit-training-tee-edition-066-black-side.jpg"
+          },
+          {
+            "imageUrl": "reebok-dri-fit-training-tee-edition-066-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-dri-fit-training-tee-edition-066-white-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-dri-fit-training-tee-edition-066-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0067",
+    "productBrand": "Converse",
+    "productBrandLogo": "converse-logo.png",
+    "productName": "Converse Windrunner Jacket - Edition 067",
+    "price": 8370.0,
+    "stockAvailability": false,
+    "productImage": "converse-windrunner-jacket-edition-067-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Converse",
+      "category": "Apparel",
+      "material": "Polyester",
+      "features": [
+        "Water Resistant",
+        "Packable Hood",
+        "Mesh Lining"
+      ],
+      "specifications": {
+        "weight": "390g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-windrunner-jacket-edition-067-navy-front.jpg"
+          },
+          {
+            "imageUrl": "converse-windrunner-jacket-edition-067-navy-side.jpg"
+          },
+          {
+            "imageUrl": "converse-windrunner-jacket-edition-067-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-windrunner-jacket-edition-067-grey-front.jpg"
+          },
+          {
+            "imageUrl": "converse-windrunner-jacket-edition-067-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0068",
+    "productBrand": "Vans",
+    "productBrandLogo": "vans-logo.png",
+    "productName": "Vans Oxford Button-Down Shirt - Edition 068",
+    "price": 3490.0,
+    "stockAvailability": true,
+    "productImage": "vans-oxford-button-down-shirt-edition-068-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Vans",
+      "category": "Apparel",
+      "material": "Cotton",
+      "features": [
+        "Button-Down Collar",
+        "Regular Fit",
+        "Breathable Cotton"
+      ],
+      "specifications": {
+        "weight": "260g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-oxford-button-down-shirt-edition-068-white-front.jpg"
+          },
+          {
+            "imageUrl": "vans-oxford-button-down-shirt-edition-068-white-side.jpg"
+          },
+          {
+            "imageUrl": "vans-oxford-button-down-shirt-edition-068-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-oxford-button-down-shirt-edition-068-sand-front.jpg"
+          },
+          {
+            "imageUrl": "vans-oxford-button-down-shirt-edition-068-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0069",
+    "productBrand": "Levi's",
+    "productBrandLogo": "levis-logo.png",
+    "productName": "Levi's Relaxed Fit Overshirt - Edition 069",
+    "price": 2924.0,
+    "stockAvailability": true,
+    "productImage": "levi-s-relaxed-fit-overshirt-edition-069-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Levi's",
+      "category": "Apparel",
+      "material": "Cotton Blend",
+      "features": [
+        "Relaxed Fit",
+        "Chest Pockets",
+        "Button Front"
+      ],
+      "specifications": {
+        "weight": "420g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-relaxed-fit-overshirt-edition-069-olive-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-relaxed-fit-overshirt-edition-069-olive-side.jpg"
+          },
+          {
+            "imageUrl": "levi-s-relaxed-fit-overshirt-edition-069-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-relaxed-fit-overshirt-edition-069-black-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-relaxed-fit-overshirt-edition-069-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0070",
+    "productBrand": "Uniqlo",
+    "productBrandLogo": "uniqlo-logo.png",
+    "productName": "Uniqlo Running Shorts - Edition 070",
+    "price": 3049.0,
+    "stockAvailability": true,
+    "productImage": "uniqlo-running-shorts-edition-070-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Uniqlo",
+      "category": "Apparel",
+      "material": "Polyester",
+      "features": [
+        "Quick Dry",
+        "Elastic Waist",
+        "Lightweight"
+      ],
+      "specifications": {
+        "weight": "190g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-running-shorts-edition-070-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-running-shorts-edition-070-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-running-shorts-edition-070-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-running-shorts-edition-070-blue-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-running-shorts-edition-070-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0071",
+    "productBrand": "The North Face",
+    "productBrandLogo": "north-face-logo.png",
+    "productName": "The North Face Fleece Crew Sweatshirt - Edition 071",
+    "price": 3999.0,
+    "stockAvailability": true,
+    "productImage": "the-north-face-fleece-crew-sweatshirt-edition-071-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "The North Face",
+      "category": "Apparel",
+      "material": "Cotton Blend",
+      "features": [
+        "Brushed Interior",
+        "Ribbed Details",
+        "Regular Fit"
+      ],
+      "specifications": {
+        "weight": "510g",
+        "sizes": [
+          "S",
+          "M",
+          "L",
+          "XL"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-fleece-crew-sweatshirt-edition-071-black-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-fleece-crew-sweatshirt-edition-071-black-side.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-fleece-crew-sweatshirt-edition-071-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-fleece-crew-sweatshirt-edition-071-white-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-fleece-crew-sweatshirt-edition-071-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0072",
+    "productBrand": "Columbia",
+    "productBrandLogo": "columbia-logo.png",
+    "productName": "Columbia Heritage 86 Cap - Edition 072",
+    "price": 1920.0,
+    "stockAvailability": true,
+    "productImage": "columbia-heritage-86-cap-edition-072-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Columbia",
+      "category": "Accessories",
+      "material": "Cotton Twill",
+      "features": [
+        "Adjustable Strap",
+        "Curved Brim",
+        "Embroidered Logo"
+      ],
+      "specifications": {
+        "weight": "95g",
+        "sizes": [
+          "S/M",
+          "M/L"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "M/L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-heritage-86-cap-edition-072-navy-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-heritage-86-cap-edition-072-navy-side.jpg"
+          },
+          {
+            "imageUrl": "columbia-heritage-86-cap-edition-072-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "M/L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-heritage-86-cap-edition-072-grey-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-heritage-86-cap-edition-072-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0073",
+    "productBrand": "Patagonia",
+    "productBrandLogo": "patagonia-logo.png",
+    "productName": "Patagonia Classic Backpack - Edition 073",
+    "price": 5249.0,
+    "stockAvailability": true,
+    "productImage": "patagonia-classic-backpack-edition-073-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Patagonia",
+      "category": "Accessories",
+      "material": "Recycled Polyester",
+      "features": [
+        "Laptop Sleeve",
+        "Water Bottle Pocket",
+        "Padded Straps"
+      ],
+      "specifications": {
+        "weight": "520g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-classic-backpack-edition-073-white-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-classic-backpack-edition-073-white-side.jpg"
+          },
+          {
+            "imageUrl": "patagonia-classic-backpack-edition-073-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "One Size",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "patagonia-classic-backpack-edition-073-sand-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-classic-backpack-edition-073-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0074",
+    "productBrand": "Herschel",
+    "productBrandLogo": "herschel-logo.png",
+    "productName": "Herschel Travel Duffle Bag - Edition 074",
+    "price": 4874.0,
+    "stockAvailability": true,
+    "productImage": "herschel-travel-duffle-bag-edition-074-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Herschel",
+      "category": "Accessories",
+      "material": "Polyester",
+      "features": [
+        "Shoe Compartment",
+        "Adjustable Strap",
+        "Water Resistant"
+      ],
+      "specifications": {
+        "weight": "580g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-travel-duffle-bag-edition-074-olive-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-travel-duffle-bag-edition-074-olive-side.jpg"
+          },
+          {
+            "imageUrl": "herschel-travel-duffle-bag-edition-074-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-travel-duffle-bag-edition-074-black-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-travel-duffle-bag-edition-074-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0075",
+    "productBrand": "Ray-Ban",
+    "productBrandLogo": "rayban-logo.png",
+    "productName": "Ray-Ban Leather Bifold Wallet - Edition 075",
+    "price": 3995.0,
+    "stockAvailability": true,
+    "productImage": "ray-ban-leather-bifold-wallet-edition-075-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Ray-Ban",
+      "category": "Accessories",
+      "material": "Leather",
+      "features": [
+        "Card Slots",
+        "ID Window",
+        "Bifold Design"
+      ],
+      "specifications": {
+        "weight": "105g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-leather-bifold-wallet-edition-075-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-leather-bifold-wallet-edition-075-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-leather-bifold-wallet-edition-075-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-leather-bifold-wallet-edition-075-blue-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-leather-bifold-wallet-edition-075-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0076",
+    "productBrand": "Casio",
+    "productBrandLogo": "casio-logo.png",
+    "productName": "Casio Vintage Digital Watch - Edition 076",
+    "price": 4120.0,
+    "stockAvailability": true,
+    "productImage": "casio-vintage-digital-watch-edition-076-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Casio",
+      "category": "Accessories",
+      "material": "Resin and Stainless Steel",
+      "features": [
+        "Digital Display",
+        "Daily Alarm",
+        "Water Resistant"
+      ],
+      "specifications": {
+        "weight": "52g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-vintage-digital-watch-edition-076-black-front.jpg"
+          },
+          {
+            "imageUrl": "casio-vintage-digital-watch-edition-076-black-side.jpg"
+          },
+          {
+            "imageUrl": "casio-vintage-digital-watch-edition-076-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-vintage-digital-watch-edition-076-white-front.jpg"
+          },
+          {
+            "imageUrl": "casio-vintage-digital-watch-edition-076-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0077",
+    "productBrand": "JBL",
+    "productBrandLogo": "jbl-logo.png",
+    "productName": "JBL Wayfarer Sunglasses - Edition 077",
+    "price": 9740.0,
+    "stockAvailability": true,
+    "productImage": "jbl-wayfarer-sunglasses-edition-077-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "JBL",
+      "category": "Accessories",
+      "material": "Acetate",
+      "features": [
+        "UV Protection",
+        "Classic Frame",
+        "Scratch Resistant"
+      ],
+      "specifications": {
+        "weight": "45g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-wayfarer-sunglasses-edition-077-navy-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-wayfarer-sunglasses-edition-077-navy-side.jpg"
+          },
+          {
+            "imageUrl": "jbl-wayfarer-sunglasses-edition-077-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-wayfarer-sunglasses-edition-077-grey-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-wayfarer-sunglasses-edition-077-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0078",
+    "productBrand": "Sony",
+    "productBrandLogo": "sony-logo.png",
+    "productName": "Sony Everyday Crew Socks - Edition 078",
+    "price": 1295.0,
+    "stockAvailability": false,
+    "productImage": "sony-everyday-crew-socks-edition-078-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Sony",
+      "category": "Accessories",
+      "material": "Cotton Blend",
+      "features": [
+        "Cushioned Sole",
+        "Arch Support",
+        "Moisture Management"
+      ],
+      "specifications": {
+        "weight": "90g",
+        "sizes": [
+          "S",
+          "M",
+          "L"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "M",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-everyday-crew-socks-edition-078-white-front.jpg"
+          },
+          {
+            "imageUrl": "sony-everyday-crew-socks-edition-078-white-side.jpg"
+          },
+          {
+            "imageUrl": "sony-everyday-crew-socks-edition-078-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-everyday-crew-socks-edition-078-sand-front.jpg"
+          },
+          {
+            "imageUrl": "sony-everyday-crew-socks-edition-078-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0079",
+    "productBrand": "Logitech",
+    "productBrandLogo": "logitech-logo.png",
+    "productName": "Logitech Laptop Sleeve 15.6-inch - Edition 079",
+    "price": 1024.0,
+    "stockAvailability": true,
+    "productImage": "logitech-laptop-sleeve-15-6-inch-edition-079-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Logitech",
+      "category": "Accessories",
+      "material": "Neoprene",
+      "features": [
+        "Padded Interior",
+        "Slim Profile",
+        "Zipper Closure"
+      ],
+      "specifications": {
+        "weight": "220g",
+        "sizes": [
+          "15.6 inch"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "15.6 inch",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-laptop-sleeve-15-6-inch-edition-079-olive-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-laptop-sleeve-15-6-inch-edition-079-olive-side.jpg"
+          },
+          {
+            "imageUrl": "logitech-laptop-sleeve-15-6-inch-edition-079-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "15.6 inch",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-laptop-sleeve-15-6-inch-edition-079-black-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-laptop-sleeve-15-6-inch-edition-079-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0080",
+    "productBrand": "Anker",
+    "productBrandLogo": "anker-logo.png",
+    "productName": "Anker Tune 770NC Headphones - Edition 080",
+    "price": 8249.0,
+    "stockAvailability": true,
+    "productImage": "anker-tune-770nc-headphones-edition-080-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Anker",
+      "category": "Electronics",
+      "material": "Plastic and Fabric",
+      "features": [
+        "Adaptive Noise Cancelling",
+        "Bluetooth",
+        "Long Battery Life"
+      ],
+      "specifications": {
+        "weight": "232g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-tune-770nc-headphones-edition-080-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "anker-tune-770nc-headphones-edition-080-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "anker-tune-770nc-headphones-edition-080-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-tune-770nc-headphones-edition-080-blue-front.jpg"
+          },
+          {
+            "imageUrl": "anker-tune-770nc-headphones-edition-080-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0081",
+    "productBrand": "Nike",
+    "productBrandLogo": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Logo_NIKE.svg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original",
+    "productName": "Nike MX Master 3S Mouse - Edition 081",
+    "price": 10370.0,
+    "stockAvailability": true,
+    "productImage": "nike-mx-master-3s-mouse-edition-081-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Nike",
+      "category": "Electronics",
+      "material": "Recycled Plastic",
+      "features": [
+        "8K DPI Sensor",
+        "Quiet Clicks",
+        "Multi-Device"
+      ],
+      "specifications": {
+        "weight": "141g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-mx-master-3s-mouse-edition-081-black-front.jpg"
+          },
+          {
+            "imageUrl": "nike-mx-master-3s-mouse-edition-081-black-side.jpg"
+          },
+          {
+            "imageUrl": "nike-mx-master-3s-mouse-edition-081-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "nike-mx-master-3s-mouse-edition-081-white-front.jpg"
+          },
+          {
+            "imageUrl": "nike-mx-master-3s-mouse-edition-081-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0082",
+    "productBrand": "Adidas",
+    "productBrandLogo": "https://logos-world.net/wp-content/uploads/2020/06/Adidas-Logo.png",
+    "productName": "Adidas Portable Bluetooth Speaker - Edition 082",
+    "price": 6499.0,
+    "stockAvailability": true,
+    "productImage": "adidas-portable-bluetooth-speaker-edition-082-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Adidas",
+      "category": "Electronics",
+      "material": "Fabric and Plastic",
+      "features": [
+        "Water Resistant",
+        "Portable Design",
+        "Rich Sound"
+      ],
+      "specifications": {
+        "weight": "550g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "adidas-portable-bluetooth-speaker-edition-082-navy-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-portable-bluetooth-speaker-edition-082-navy-side.jpg"
+          },
+          {
+            "imageUrl": "adidas-portable-bluetooth-speaker-edition-082-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "One Size",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "adidas-portable-bluetooth-speaker-edition-082-grey-front.jpg"
+          },
+          {
+            "imageUrl": "adidas-portable-bluetooth-speaker-edition-082-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0083",
+    "productBrand": "Puma",
+    "productBrandLogo": "puma-logo.png",
+    "productName": "Puma Wireless Earbuds - Edition 083",
+    "price": 5624.0,
+    "stockAvailability": true,
+    "productImage": "puma-wireless-earbuds-edition-083-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Puma",
+      "category": "Electronics",
+      "material": "Plastic",
+      "features": [
+        "Noise Reduction",
+        "Touch Controls",
+        "Charging Case"
+      ],
+      "specifications": {
+        "weight": "45g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-wireless-earbuds-edition-083-white-front.jpg"
+          },
+          {
+            "imageUrl": "puma-wireless-earbuds-edition-083-white-side.jpg"
+          },
+          {
+            "imageUrl": "puma-wireless-earbuds-edition-083-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "puma-wireless-earbuds-edition-083-sand-front.jpg"
+          },
+          {
+            "imageUrl": "puma-wireless-earbuds-edition-083-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0084",
+    "productBrand": "New Balance",
+    "productBrandLogo": "new-balance-logo.png",
+    "productName": "New Balance USB-C Power Bank - Edition 084",
+    "price": 3749.0,
+    "stockAvailability": true,
+    "productImage": "new-balance-usb-c-power-bank-edition-084-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "New Balance",
+      "category": "Electronics",
+      "material": "Aluminium",
+      "features": [
+        "Fast Charging",
+        "Dual Output",
+        "LED Indicator"
+      ],
+      "specifications": {
+        "weight": "440g",
+        "sizes": [
+          "10000mAh"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "10000mAh",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-usb-c-power-bank-edition-084-olive-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-usb-c-power-bank-edition-084-olive-side.jpg"
+          },
+          {
+            "imageUrl": "new-balance-usb-c-power-bank-edition-084-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "10000mAh",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "new-balance-usb-c-power-bank-edition-084-black-front.jpg"
+          },
+          {
+            "imageUrl": "new-balance-usb-c-power-bank-edition-084-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0085",
+    "productBrand": "ASICS",
+    "productBrandLogo": "asics-logo.png",
+    "productName": "ASICS Multi-Device Keyboard - Edition 085",
+    "price": 3495.0,
+    "stockAvailability": true,
+    "productImage": "asics-multi-device-keyboard-edition-085-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "ASICS",
+      "category": "Electronics",
+      "material": "Plastic",
+      "features": [
+        "Bluetooth",
+        "Compact Layout",
+        "Multi-OS"
+      ],
+      "specifications": {
+        "weight": "423g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-multi-device-keyboard-edition-085-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "asics-multi-device-keyboard-edition-085-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "asics-multi-device-keyboard-edition-085-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "asics-multi-device-keyboard-edition-085-blue-front.jpg"
+          },
+          {
+            "imageUrl": "asics-multi-device-keyboard-edition-085-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0086",
+    "productBrand": "Reebok",
+    "productBrandLogo": "reebok-logo.png",
+    "productName": "Reebok Portable SSD 1TB - Edition 086",
+    "price": 11124.0,
+    "stockAvailability": true,
+    "productImage": "reebok-portable-ssd-1tb-edition-086-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Reebok",
+      "category": "Electronics",
+      "material": "Aluminium",
+      "features": [
+        "USB 3.2",
+        "Compact Design",
+        "Hardware Encryption"
+      ],
+      "specifications": {
+        "weight": "58g",
+        "sizes": [
+          "1TB"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "1TB",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-portable-ssd-1tb-edition-086-black-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-portable-ssd-1tb-edition-086-black-side.jpg"
+          },
+          {
+            "imageUrl": "reebok-portable-ssd-1tb-edition-086-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "1TB",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "reebok-portable-ssd-1tb-edition-086-white-front.jpg"
+          },
+          {
+            "imageUrl": "reebok-portable-ssd-1tb-edition-086-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0087",
+    "productBrand": "Converse",
+    "productBrandLogo": "converse-logo.png",
+    "productName": "Converse USB-C Fast Charger - Edition 087",
+    "price": 2249.0,
+    "stockAvailability": true,
+    "productImage": "converse-usb-c-fast-charger-edition-087-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Converse",
+      "category": "Electronics",
+      "material": "Plastic",
+      "features": [
+        "Power Delivery",
+        "Compact Design",
+        "Overheat Protection"
+      ],
+      "specifications": {
+        "weight": "85g",
+        "sizes": [
+          "30W"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "30W",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-usb-c-fast-charger-edition-087-navy-front.jpg"
+          },
+          {
+            "imageUrl": "converse-usb-c-fast-charger-edition-087-navy-side.jpg"
+          },
+          {
+            "imageUrl": "converse-usb-c-fast-charger-edition-087-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "30W",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "converse-usb-c-fast-charger-edition-087-grey-front.jpg"
+          },
+          {
+            "imageUrl": "converse-usb-c-fast-charger-edition-087-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0088",
+    "productBrand": "Vans",
+    "productBrandLogo": "vans-logo.png",
+    "productName": "Vans Smart Fitness Band - Edition 088",
+    "price": 3874.0,
+    "stockAvailability": true,
+    "productImage": "vans-smart-fitness-band-edition-088-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Vans",
+      "category": "Electronics",
+      "material": "Aluminium and TPU",
+      "features": [
+        "AMOLED Display",
+        "Fitness Tracking",
+        "Long Battery Life"
+      ],
+      "specifications": {
+        "weight": "27g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-smart-fitness-band-edition-088-white-front.jpg"
+          },
+          {
+            "imageUrl": "vans-smart-fitness-band-edition-088-white-side.jpg"
+          },
+          {
+            "imageUrl": "vans-smart-fitness-band-edition-088-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "vans-smart-fitness-band-edition-088-sand-front.jpg"
+          },
+          {
+            "imageUrl": "vans-smart-fitness-band-edition-088-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0089",
+    "productBrand": "Levi's",
+    "productBrandLogo": "levis-logo.png",
+    "productName": "Levi's Wireless Gaming Headset - Edition 089",
+    "price": 6495.0,
+    "stockAvailability": false,
+    "productImage": "levi-s-wireless-gaming-headset-edition-089-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Levi's",
+      "category": "Electronics",
+      "material": "Plastic and Fabric",
+      "features": [
+        "Low-Latency Audio",
+        "Built-In Microphone",
+        "Comfort Fit"
+      ],
+      "specifications": {
+        "weight": "265g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-wireless-gaming-headset-edition-089-olive-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-wireless-gaming-headset-edition-089-olive-side.jpg"
+          },
+          {
+            "imageUrl": "levi-s-wireless-gaming-headset-edition-089-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "levi-s-wireless-gaming-headset-edition-089-black-front.jpg"
+          },
+          {
+            "imageUrl": "levi-s-wireless-gaming-headset-edition-089-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0090",
+    "productBrand": "Uniqlo",
+    "productBrandLogo": "uniqlo-logo.png",
+    "productName": "Uniqlo Smart LED Bulb - Edition 090",
+    "price": 1624.0,
+    "stockAvailability": true,
+    "productImage": "uniqlo-smart-led-bulb-edition-090-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Uniqlo",
+      "category": "Home",
+      "material": "Glass and Plastic",
+      "features": [
+        "Dimmable",
+        "App Control",
+        "Warm and Cool White"
+      ],
+      "specifications": {
+        "weight": "72g",
+        "sizes": [
+          "E27"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "E27",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-smart-led-bulb-edition-090-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-smart-led-bulb-edition-090-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-smart-led-bulb-edition-090-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "E27",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "uniqlo-smart-led-bulb-edition-090-blue-front.jpg"
+          },
+          {
+            "imageUrl": "uniqlo-smart-led-bulb-edition-090-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0091",
+    "productBrand": "The North Face",
+    "productBrandLogo": "north-face-logo.png",
+    "productName": "The North Face Insulated Water Bottle - Edition 091",
+    "price": 2049.0,
+    "stockAvailability": true,
+    "productImage": "the-north-face-insulated-water-bottle-edition-091-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "The North Face",
+      "category": "Home",
+      "material": "Stainless Steel",
+      "features": [
+        "Double Wall",
+        "Leak Resistant",
+        "Reusable"
+      ],
+      "specifications": {
+        "weight": "310g",
+        "sizes": [
+          "750ml"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "750ml",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "the-north-face-insulated-water-bottle-edition-091-black-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-insulated-water-bottle-edition-091-black-side.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-insulated-water-bottle-edition-091-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "750ml",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "the-north-face-insulated-water-bottle-edition-091-white-front.jpg"
+          },
+          {
+            "imageUrl": "the-north-face-insulated-water-bottle-edition-091-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0092",
+    "productBrand": "Columbia",
+    "productBrandLogo": "columbia-logo.png",
+    "productName": "Columbia Table Lamp - Edition 092",
+    "price": 1999.0,
+    "stockAvailability": true,
+    "productImage": "columbia-table-lamp-edition-092-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Columbia",
+      "category": "Home",
+      "material": "Glass and Metal",
+      "features": [
+        "Diffused Light",
+        "Minimal Design",
+        "Tabletop Use"
+      ],
+      "specifications": {
+        "weight": "1800g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-table-lamp-edition-092-navy-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-table-lamp-edition-092-navy-side.jpg"
+          },
+          {
+            "imageUrl": "columbia-table-lamp-edition-092-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "columbia-table-lamp-edition-092-grey-front.jpg"
+          },
+          {
+            "imageUrl": "columbia-table-lamp-edition-092-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0093",
+    "productBrand": "Patagonia",
+    "productBrandLogo": "patagonia-logo.png",
+    "productName": "Patagonia Air Fryer - Edition 093",
+    "price": 9124.0,
+    "stockAvailability": true,
+    "productImage": "patagonia-air-fryer-edition-093-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Patagonia",
+      "category": "Home",
+      "material": "Plastic and Metal",
+      "features": [
+        "Rapid Air Technology",
+        "Adjustable Timer",
+        "Non-Stick Basket"
+      ],
+      "specifications": {
+        "weight": "4100g",
+        "sizes": [
+          "4.1L"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "4.1L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-air-fryer-edition-093-white-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-air-fryer-edition-093-white-side.jpg"
+          },
+          {
+            "imageUrl": "patagonia-air-fryer-edition-093-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "4.1L",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "patagonia-air-fryer-edition-093-sand-front.jpg"
+          },
+          {
+            "imageUrl": "patagonia-air-fryer-edition-093-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0094",
+    "productBrand": "Herschel",
+    "productBrandLogo": "herschel-logo.png",
+    "productName": "Herschel Coffee Machine - Edition 094",
+    "price": 10240.0,
+    "stockAvailability": true,
+    "productImage": "herschel-coffee-machine-edition-094-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Herschel",
+      "category": "Home",
+      "material": "Plastic and Metal",
+      "features": [
+        "Compact Design",
+        "One-Touch Operation",
+        "Auto Shutoff"
+      ],
+      "specifications": {
+        "weight": "2300g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-coffee-machine-edition-094-olive-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-coffee-machine-edition-094-olive-side.jpg"
+          },
+          {
+            "imageUrl": "herschel-coffee-machine-edition-094-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "herschel-coffee-machine-edition-094-black-front.jpg"
+          },
+          {
+            "imageUrl": "herschel-coffee-machine-edition-094-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0095",
+    "productBrand": "Ray-Ban",
+    "productBrandLogo": "rayban-logo.png",
+    "productName": "Ray-Ban Mixer Grinder - Edition 095",
+    "price": 4374.0,
+    "stockAvailability": true,
+    "productImage": "ray-ban-mixer-grinder-edition-095-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Ray-Ban",
+      "category": "Home",
+      "material": "Stainless Steel and Plastic",
+      "features": [
+        "Three Jars",
+        "Overload Protection",
+        "Steel Blades"
+      ],
+      "specifications": {
+        "weight": "3600g",
+        "sizes": [
+          "750W"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "750W",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-mixer-grinder-edition-095-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-mixer-grinder-edition-095-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-mixer-grinder-edition-095-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "750W",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "ray-ban-mixer-grinder-edition-095-blue-front.jpg"
+          },
+          {
+            "imageUrl": "ray-ban-mixer-grinder-edition-095-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0096",
+    "productBrand": "Casio",
+    "productBrandLogo": "casio-logo.png",
+    "productName": "Casio Desk Organizer - Edition 096",
+    "price": 1799.0,
+    "stockAvailability": true,
+    "productImage": "casio-desk-organizer-edition-096-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Casio",
+      "category": "Home",
+      "material": "Bamboo",
+      "features": [
+        "Multiple Compartments",
+        "Compact Design",
+        "Easy Clean"
+      ],
+      "specifications": {
+        "weight": "650g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Black",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-desk-organizer-edition-096-black-front.jpg"
+          },
+          {
+            "imageUrl": "casio-desk-organizer-edition-096-black-side.jpg"
+          },
+          {
+            "imageUrl": "casio-desk-organizer-edition-096-black-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "casio-desk-organizer-edition-096-white-front.jpg"
+          },
+          {
+            "imageUrl": "casio-desk-organizer-edition-096-white-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0097",
+    "productBrand": "JBL",
+    "productBrandLogo": "jbl-logo.png",
+    "productName": "JBL Glass Storage Set - Edition 097",
+    "price": 2124.0,
+    "stockAvailability": true,
+    "productImage": "jbl-glass-storage-set-edition-097-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "JBL",
+      "category": "Home",
+      "material": "Borosilicate Glass",
+      "features": [
+        "Heat Resistant",
+        "Odour Resistant",
+        "Dishwasher Safe"
+      ],
+      "specifications": {
+        "weight": "900g",
+        "sizes": [
+          "Set of 3"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Navy",
+        "size": "Set of 3",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-glass-storage-set-edition-097-navy-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-glass-storage-set-edition-097-navy-side.jpg"
+          },
+          {
+            "imageUrl": "jbl-glass-storage-set-edition-097-navy-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Grey",
+        "size": "Set of 3",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "jbl-glass-storage-set-edition-097-grey-front.jpg"
+          },
+          {
+            "imageUrl": "jbl-glass-storage-set-edition-097-grey-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0098",
+    "productBrand": "Sony",
+    "productBrandLogo": "sony-logo.png",
+    "productName": "Sony Yoga Mat 5mm - Edition 098",
+    "price": 2249.0,
+    "stockAvailability": true,
+    "productImage": "sony-yoga-mat-5mm-edition-098-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Sony",
+      "category": "Sports",
+      "material": "TPE",
+      "features": [
+        "Non-Slip",
+        "Cushioned",
+        "Easy Clean"
+      ],
+      "specifications": {
+        "weight": "850g",
+        "sizes": [
+          "One Size"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "White",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-yoga-mat-5mm-edition-098-white-front.jpg"
+          },
+          {
+            "imageUrl": "sony-yoga-mat-5mm-edition-098-white-side.jpg"
+          },
+          {
+            "imageUrl": "sony-yoga-mat-5mm-edition-098-white-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Sand",
+        "size": "One Size",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "sony-yoga-mat-5mm-edition-098-sand-front.jpg"
+          },
+          {
+            "imageUrl": "sony-yoga-mat-5mm-edition-098-sand-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0099",
+    "productBrand": "Logitech",
+    "productBrandLogo": "logitech-logo.png",
+    "productName": "Logitech Resistance Bands Set - Edition 099",
+    "price": 799.0,
+    "stockAvailability": true,
+    "productImage": "logitech-resistance-bands-set-edition-099-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Logitech",
+      "category": "Sports",
+      "material": "Latex",
+      "features": [
+        "Three Resistance Levels",
+        "Portable",
+        "Non-Slip"
+      ],
+      "specifications": {
+        "weight": "350g",
+        "sizes": [
+          "Light",
+          "Medium",
+          "Heavy"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Olive",
+        "size": "Medium",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-resistance-bands-set-edition-099-olive-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-resistance-bands-set-edition-099-olive-side.jpg"
+          },
+          {
+            "imageUrl": "logitech-resistance-bands-set-edition-099-olive-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Black",
+        "size": "Heavy",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "logitech-resistance-bands-set-edition-099-black-front.jpg"
+          },
+          {
+            "imageUrl": "logitech-resistance-bands-set-edition-099-black-side.jpg"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "productId": "ESN-0100",
+    "productBrand": "Anker",
+    "productBrandLogo": "anker-logo.png",
+    "productName": "Anker Badminton Racket - Edition 100",
+    "price": 4124.0,
+    "stockAvailability": false,
+    "productImage": "anker-badminton-racket-edition-100-main.jpg",
+    "wishlist": false,
+    "attributes": {
+      "brand": "Anker",
+      "category": "Sports",
+      "material": "Graphite",
+      "features": [
+        "Isometric Head",
+        "Lightweight Frame",
+        "Flexible Shaft"
+      ],
+      "specifications": {
+        "weight": "78g",
+        "sizes": [
+          "G4"
+        ]
+      }
+    },
+    "variants": [
+      {
+        "color": "Charcoal",
+        "size": "G4",
+        "availability": true,
+        "images": [
+          {
+            "imageUrl": "anker-badminton-racket-edition-100-charcoal-front.jpg"
+          },
+          {
+            "imageUrl": "anker-badminton-racket-edition-100-charcoal-side.jpg"
+          },
+          {
+            "imageUrl": "anker-badminton-racket-edition-100-charcoal-back.jpg"
+          }
+        ]
+      },
+      {
+        "color": "Blue",
+        "size": "G4",
+        "availability": false,
+        "images": [
+          {
+            "imageUrl": "anker-badminton-racket-edition-100-blue-front.jpg"
+          },
+          {
+            "imageUrl": "anker-badminton-racket-edition-100-blue-side.jpg"
+          }
+        ]
+      }
+    ]
+  }
+]
