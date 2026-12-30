@@ -46,6 +46,12 @@ const VirtualizedProductsGrid = ({
     overscan: 2,
   });
 
+  console.log("Products:", products.length);
+console.log("Columns:", columns);
+console.log("Rows:", rows);
+console.log("Virtual items:", rowVirtualizer.getVirtualItems());
+console.log("Total virtual height:", rowVirtualizer.getTotalSize());
+
   return (
     <VirtualizedContainer ref={parentRef}>
       <VirtualizedContent

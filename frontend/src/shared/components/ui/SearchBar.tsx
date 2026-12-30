@@ -1,4 +1,5 @@
-import { useEffect, useRef, useState } from "react";
+import { debounce } from "@/shared/utils/debounce";
+import { useEffect, useMemo, useRef, useState } from "react";
 import styled from "styled-components";
 
 type SearchBarProps = {
@@ -18,9 +19,15 @@ const SearchBar = ({ isOpen, setSearchQuery }: SearchBarProps) => {
     }
   }, [isOpen]);
 
+  const debouncedSearch = useMemo(
+    () => debounce(setSearchQuery, 300),
+    [setSearchQuery],
+  );
+
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const value = e.target.value;
     setSearch(value);
+    debouncedSearch(value);
   };
 
   const handleClick = (e: React.KeyboardEvent<HTMLInputElement>) => {

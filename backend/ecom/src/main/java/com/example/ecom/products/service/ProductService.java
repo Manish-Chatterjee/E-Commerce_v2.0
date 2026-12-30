@@ -7,6 +7,9 @@ import java.util.Random;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.Pageable;
+
 import com.example.ecom.products.repository.ProductRepository;
 import com.example.ecom.products.repository.ProductVariantRepository;
 
@@ -27,13 +30,14 @@ public class ProductService {
 
 //	@Autowired
 //	private ProductRepository productRepository;
-	
+
 	private final ObjectMapper objectMapper;
 
 	private final ProductRepository productRepository;
 	private final ProductVariantRepository productVariantRepository;
 
-	public ProductService(ProductRepository productRepository, ProductVariantRepository productVariantRepository, ObjectMapper objectMapper) {
+	public ProductService(ProductRepository productRepository, ProductVariantRepository productVariantRepository,
+			ObjectMapper objectMapper) {
 		this.productRepository = productRepository;
 		this.productVariantRepository = productVariantRepository;
 		this.objectMapper = objectMapper;
@@ -149,17 +153,53 @@ public class ProductService {
 		return productRepository.findByProductId(productId)
 				.orElseThrow(() -> new RuntimeException("Product not found"));
 	}
-	
+
 	public List<Product> findByAttributes(Map<String, Object> filters) {
+
+		try {
+			String jsonFilter = objectMapper.writeValueAsString(filters);
+
+			return productRepository.findByAttributesContaining(jsonFilter);
+
+		} catch (JsonProcessingException e) {
+			throw new IllegalArgumentException("Unable to convert product filters to JSON", e);
+		}
+	}
+	
+	
+	// Get all products with pagination
+	public Page<Product> getAllProducts(Pageable pageable) {
+	    return productRepository.findAll(pageable);
+	}
+
+	// Search products by name with pagination
+	public Page<Product> searchProducts(
+	        String productName,
+	        Pageable pageable) {
+
+	    return productRepository.findByProductNameContainingIgnoreCase(
+	            productName,
+	            pageable
+	    );
+	}
+
+	// Filter products using JSONB with pagination
+	public Page<Product> findByAttributes(
+	        Map<String, Object> filters,
+	        Pageable pageable) {
 
 	    try {
 	        String jsonFilter = objectMapper.writeValueAsString(filters);
 
-	        return productRepository.findByAttributesContaining(jsonFilter);
+	        return productRepository.findByAttributesContaining(
+	                jsonFilter,
+	                pageable
+	        );
 
 	    } catch (JsonProcessingException e) {
 	        throw new IllegalArgumentException(
-	                "Unable to convert product filters to JSON", e);
+	                "Unable to convert product filters to JSON", e
+	        );
 	    }
 	}
 

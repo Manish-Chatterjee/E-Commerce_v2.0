@@ -2,8 +2,14 @@ package com.example.ecom;
 
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
+import org.springframework.data.web.config.EnableSpringDataWebSupport;
+import org.springframework.data.web.config.EnableSpringDataWebSupport.PageSerializationMode;
 
 @SpringBootApplication
+// fixing the pageable warning
+//@EnableSpringDataWebSupport(
+//	    pageSerializationMode = PageSerializationMode.VIA_DTO
+//	)
 public class EcomApplication {
 
 	public static void main(String[] args) {

@@ -1,5 +1,6 @@
 import { apiClient } from "@/api/apiClient";
 import type { Product } from "../types/product";
+import type { PageResponse } from "../types/pageResponse";
 
 export const getAllProducts = () => {
   return apiClient<Product[]>("/products/allProducts");
@@ -30,3 +31,18 @@ export const updateWishlist = (productId: string, wishlist: boolean) =>
 //   apiClient<void>(`/products/${id}`, {
 //     method: "DELETE",
 //   });
+
+// using pagination
+export const getProductsPage = (
+  page: number,
+  size: number,
+  // sortBy = "id",
+  // direction = "asc",
+  searchQuery = "",
+) => {
+  const endpoint = searchQuery.trim()
+    ? `/products/search?productName=${encodeURIComponent(searchQuery.trim())}&page=${page}&size=${size}`
+    : `/products/page?page=${page}&size=${size}`;
+
+  return apiClient<PageResponse<Product>>(endpoint);
+};
